@@ -1,0 +1,190 @@
+--- a/generic/tclgd.c
++++ b/generic/tclgd.c
+@@ -8,6 +8,7 @@
+  */
+ 
+ #include "tclgd.h"
++#include <limits.h>
+ #include <string.h>
+ 
+ 
+@@ -112,6 +113,20 @@
+     return nChanged;
+ }
+ 
++/* GD owns the encoder buffer until Tcl has copied the result. */
++static int
++tclgd_encodedData(Tcl_Interp *interp, void *bytes, int size)
++{
++    if (bytes == NULL || size <= 0) {
++        gdFree(bytes);
++        Tcl_SetObjResult(interp, Tcl_NewStringObj("GD image encoding failed", -1));
++        return TCL_ERROR;
++    }
++    Tcl_SetObjResult(interp, Tcl_NewByteArrayObj(bytes, size));
++    gdFree(bytes);
++    return TCL_OK;
++}
++
+ /* tclgd_supportsFileType -- runtime check for file format support */
+ enum filetypes {
+     FILE_GD,
+@@ -119,6 +134,7 @@
+     FILE_GIF,
+     FILE_PNG,
+     FILE_JPEG,
++    FILE_WEBP,
+     FILE_WBMP,
+     FILE_XPM,
+     FILE_XBM,
+@@ -136,6 +152,7 @@
+     EXT(gif),
+     EXT(png),
+     EXT(jpeg),
++    EXT(webp),
+     EXT(wbmp),
+     EXT(xpm),
+     EXT(xbm),
+@@ -503,6 +520,7 @@
+ 	"rewrite_color",
+ 	"write_jpeg",
+ 	"jpeg_data",
++	"webp_data",
+ 	"write_gif",
+ 	"gif_data",
+ 	"gif_anim_begin",
+@@ -575,6 +593,7 @@
+ 	OPT_REWRITE_COLOR,
+ 	OPT_WRITE_JPEG,
+ 	OPT_JPEG_DATA,
++	OPT_WEBP_DATA,
+ 	OPT_WRITE_GIF,
+ 	OPT_GIF_DATA,
+ 	OPT_GIF_ANIM_BEGIN,
+@@ -2115,7 +2134,7 @@
+ 
+       case OPT_JPEG_DATA: {
+ 	int      quality;
+-	int      size;
++	int      size = 0;
+ 	void    *memPtr;
+ 
+ 	CHECK_SUPPORT(JPEG)
+@@ -2130,8 +2149,27 @@
+ 	}
+ 
+ 	memPtr = gdImageJpegPtr (im, &size, quality);
+-	Tcl_SetObjResult (interp, Tcl_NewByteArrayObj (memPtr, size));
+-	break;
++	return tclgd_encodedData(interp, memPtr, size);
++      }
++
++      case OPT_WEBP_DATA: {
++        int quality, size = 0;
++        void *bytes;
++
++        CHECK_SUPPORT(WEBP)
++        if (objc != 3) {
++            Tcl_WrongNumArgs(interp, 2, objv, "quality");
++            return TCL_ERROR;
++        }
++        if (Tcl_GetIntFromObj(interp, objv[2], &quality) != TCL_OK) {
++            return TCL_ERROR;
++        }
++        if (quality < -1 || quality > 100) {
++            Tcl_SetObjResult(interp, Tcl_NewStringObj("WebP quality must be -1 or between 0 and 100", -1));
++            return TCL_ERROR;
++        }
++        bytes = gdImageWebpPtrEx(im, &size, quality);
++        return tclgd_encodedData(interp, bytes, size);
+       }
+ 
+       case OPT_WRITE_GIF: {
+@@ -2154,7 +2192,7 @@
+       }
+ 
+       case OPT_GIF_DATA: {
+-	int      size;
++	int      size = 0;
+ 	void    *memPtr;
+ 
+ 	CHECK_SUPPORT(GIF)
+@@ -2165,8 +2203,7 @@
+ 	}
+ 
+ 	memPtr = gdImageGifPtr (im, &size);
+-	Tcl_SetObjResult (interp, Tcl_NewByteArrayObj (memPtr, size));
+-	break;
++	return tclgd_encodedData(interp, memPtr, size);
+       }
+ 
+       case OPT_GIF_ANIM_BEGIN: {
+@@ -2299,7 +2336,7 @@
+ 
+       case OPT_PNG_DATA: {
+ 	int      compression;
+-	int      size;
++	int      size = 0;
+ 	void    *memPtr;
+ 
+ 	CHECK_SUPPORT(PNG)
+@@ -2319,8 +2356,7 @@
+ 	}
+ 
+ 	memPtr = gdImagePngPtrEx (im, &size, compression);
+-	Tcl_SetObjResult (interp, Tcl_NewByteArrayObj (memPtr, size));
+-	break;
++	return tclgd_encodedData(interp, memPtr, size);
+       }
+ 
+       case OPT_WRITE_WBMP: {
+@@ -2638,6 +2674,7 @@
+ 	"create_truecolor",
+ 	"create_from_jpeg",
+ 	"create_from_jpeg_data",
++	"create_from_webp_data",
+ 	"create_from_png",
+ 	"create_from_png_data",
+ 	"create_from_gif",
+@@ -2663,6 +2700,7 @@
+ 	OPT_CREATE_TRUECOLOR,
+ 	OPT_CREATE_FROM_JPEG,
+ 	OPT_CREATE_FROM_JPEG_DATA,
++	OPT_CREATE_FROM_WEBP_DATA,
+ 	OPT_CREATE_FROM_PNG,
+ 	OPT_CREATE_FROM_PNG_DATA,
+ 	OPT_CREATE_FROM_GIF,
+@@ -2765,6 +2803,24 @@
+ 	break;
+       }
+ 
++      case OPT_CREATE_FROM_WEBP_DATA: {
++        Tcl_Size size;
++        unsigned char *bytes;
++
++        CHECK_SUPPORT(WEBP)
++        if (objc != 4) {
++            Tcl_WrongNumArgs(interp, 2, objv, "name data");
++            return TCL_ERROR;
++        }
++        bytes = Tcl_GetByteArrayFromObj(objv[3], &size);
++        if (size > INT_MAX) {
++            Tcl_SetObjResult(interp, Tcl_NewStringObj("WebP data exceeds the GD buffer limit", -1));
++            return TCL_ERROR;
++        }
++        im = gdImageCreateFromWebpPtr((int)size, bytes);
++        break;
++      }
++
+       case OPT_CREATE_FROM_PNG: {
+ 	CHECK_SUPPORT(PNG)
+ 
+@@ -3050,7 +3106,7 @@
+ 	    return TCL_ERROR;
+ 	}
+ 
+-	for (int i = 0; types[i].name != NULL; i++) {
++	for (int i = 0; i < FILE_end; i++) {
+ 	    if (tclgd_supportsFileType(i)) {
+ 		Tcl_AppendElement (interp, types[i].name);
+ 	    }

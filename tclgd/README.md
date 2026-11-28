@@ -1,7 +1,8 @@
 # tclgd
 
-`ttrek install tclgd` installs FlightAware's `tcl.gd` 1.4.0 and its GD,
-PNG, JPEG, FreeType, and zlib dependencies. Load it with `package require tclgd`.
+The `tclgd@1.4.1-ttrek.1` recipe adds WebP bytearray commands to FlightAware's
+`tcl.gd` 1.4.0. It uses GD 2.3.3 with JPEG, PNG, GIF, FreeType and WebP
+support. Tcl continues to report `package require tclgd` as 1.4.0.
 The build requires a C/C++ compiler, Make, CMake, Autoconf, and pkg-config.
 
 Both Tcl 8.6 and Tcl 9 are supported. The upstream release contains the Tcl 9
@@ -17,23 +18,36 @@ the recipe with `ttrek install -y -force tclgd`.
 From an initialized project using this registry:
 
 ```sh
-ttrek install tclgd@1.4.0
+ttrek install tclgd@1.4.1-ttrek.1
 ttrek run -package tclgd -script demo
 # Choose an output filename:
 ttrek run -package tclgd -script demo -- drawing.png
-# Encode and decode PNG, JPEG, and GIF images:
+# Encode and decode PNG, JPEG, GIF and WebP images:
 ttrek run -package tclgd -script demo-formats -- images
 ```
 
 The scripts use the recipe's `file` references. They write images in the current
 working directory (or the supplied destination) and refuse to overwrite files.
 `demo` draws shapes and writes a PNG through a Tcl channel. `demo-formats` uses
-byte arrays to encode and decode all three formats and checks image dimensions.
+byte arrays to encode and decode all four formats and checks image dimensions.
 
-The GD dependency enables PNG, JPEG, GIF, WBMP, legacy GD/GD2, and FreeType
-rendering. Optional TIFF, WebP, HEIF, AVIF, XPM, fontconfig, and RAQM support is
-not enabled. `libjpeg-turbo` supplies the libjpeg API; its separate TurboJPEG API,
-command-line tools, and upstream test programs are not installed.
+Use `GD create_from_webp_data #auto $bytes` to decode an in-memory WebP. The
+`webp_data` method takes a truecolor image and a quality from 0 to 100, or -1
+for GD's default of 80. It returns a Tcl bytearray. `GD features` lists
+`webp` when the codec is available.
+
+```tcl
+set image [GD create_from_webp_data #auto $bytes]
+try {
+    set encoded [$image webp_data 85]
+} finally {
+    rename $image {}
+}
+```
+
+The `libgd@2.3.4-ttrek.1` recipe uses GD 2.3.3 and the `libwebp@1.6.0`
+CMake libraries, including SharpYUV. The original `tclgd@1.4.0` and
+`libgd@2.3.3` recipes are available for projects pinned to them.
 
 Shared libraries are the default. With `+static`, the libraries and Tcl
 extension are archives for embedding; the application must register
