@@ -18,8 +18,7 @@
         "cmd": "unpack"
       },
       {
-        "cmd": "cd",
-        "dirname": "$SOURCE_DIR"
+        "cmd": "cd"
       },
       {
         "cmd": "cmake_config",
