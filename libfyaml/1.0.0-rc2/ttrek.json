@@ -15,11 +15,13 @@
   "scripts": {},
   "dependencies": {},
   "devDependencies": {},
+  "recipeChecksum": "a1c9f78016c62f712a172483667eaf685120f373439643d943c74fc105555007",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/pantoniou/libfyaml/archive/refs/tags/v1.0.0-rc2.tar.gz"
+        "url": "https://github.com/pantoniou/libfyaml/archive/refs/tags/v1.0.0-rc2.tar.gz",
+        "sha256": "d8406971663c7624d15768ecbc78e56445de14b4cf40898fbe487925fafae7fd"
       },
       {
         "cmd": "unpack"

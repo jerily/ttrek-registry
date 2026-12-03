@@ -30,11 +30,13 @@
     "pure-tcl-aws-core": "^0.1.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "a6489a81aaca7efdf2fa5e1ac400e54344abcbf738e85496fe6462817f46a1dc",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/pure-tcl-aws-lambda/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/jerily/pure-tcl-aws-lambda/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "c382fc7834d9fc0f2edc15f8c1edf5d86808ed67bb34ba033fa5c0d19132ea6b"
       },
       {
         "cmd": "unpack"

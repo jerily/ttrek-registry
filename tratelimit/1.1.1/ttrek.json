@@ -23,11 +23,13 @@
     "tpathexp": "^1.2.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "4b3ee3c1239eda45106921dcbc0bf60bfe201606244263d88af8ded1ba875a6f",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tratelimit/archive/refs/tags/v1.1.1.tar.gz"
+        "url": "https://github.com/jerily/tratelimit/archive/refs/tags/v1.1.1.tar.gz",
+        "sha256": "e31e1d8170b8623c8339e3724248ef73039afd8a87b93d6fdf69ad6042266d4c"
       },
       {
         "cmd": "unpack"

@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "f544ced851d153d4da5a6257516513561e21756662c73010ff74183f8ab9493c",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/tcltk/tcl/archive/refs/tags/core-8-6-14.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/tcltk/tcl/archive/refs/tags/core-8-6-14.tar.gz", "sha256": "186a75c524ad20ef0cbcf159253bfcb0510b3b2e605c05d2d7abe93351fa5636" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

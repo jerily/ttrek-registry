@@ -14,11 +14,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "91cb97a999d2e8a27847b1f5bc398873d0a4f1d421520169d88fd545442dc2c8",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/ttrie/releases/download/v0.1.1/ttrie-0.1.1.tar.gz"
+        "url": "https://github.com/jerily/ttrie/releases/download/v0.1.1/ttrie-0.1.1.tar.gz",
+        "sha256": "a7b3159cccaaac696f9547a87fad580ea565afa617bbab089f2a3cd2c74ea198"
       },
       {
         "cmd": "unpack"

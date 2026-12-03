@@ -13,9 +13,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "adf66f7025240ec2772e45348660848b9572a6f4acfbd0a07d5dfec0a94056a4",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://curl.se/download/curl-8.7.1.tar.gz" },
+			{ "cmd": "download", "url": "https://curl.se/download/curl-8.7.1.tar.gz", "sha256": "f91249c87f68ea00cf27c44fdfa5a78423e41e71b7d408e5901a9896d905c495" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

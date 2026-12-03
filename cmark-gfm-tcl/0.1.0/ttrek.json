@@ -12,11 +12,13 @@
     "cmark-gfm": "0.29.0-gfm.13"
   },
   "devDependencies": {},
+  "recipeChecksum": "74519340d0840d5983d7022a3ad9a173ee86090112093f2defaaffbadc2e19a9",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/cmark-gfm-tcl/archive/1b4798243d3f84e2006d01e2735409ea6149edae.tar.gz"
+        "url": "https://github.com/jerily/cmark-gfm-tcl/archive/1b4798243d3f84e2006d01e2735409ea6149edae.tar.gz",
+        "sha256": "a5ef89f0f4ecf4c4456efd40613e0645c0c0674a94f92bde31d150e8cfe7c0d2"
       },
       {
         "cmd": "unpack"

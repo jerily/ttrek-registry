@@ -12,11 +12,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "3a84dd3cb61dcfaba9e48365bf3fbcf4b3972299acaeb7745e1e26b05fcc792e",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/twebserver/archive/refs/tags/v1.47.60.tar.gz"
+        "url": "https://github.com/jerily/twebserver/archive/refs/tags/v1.47.60.tar.gz",
+        "sha256": "58fea795697c79e7605e14ed1f9cc945087534966b2401ca56ab203370cbd24e"
       },
       {
         "cmd": "unpack"

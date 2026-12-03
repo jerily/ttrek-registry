@@ -33,11 +33,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "395d358fb7db3ef8be628eb41fcda1d1114814edad03fe6f750bc32189f768e5",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://xorg.freedesktop.org/archive/individual/lib/libXfixes-6.0.2.tar.gz"
+        "url": "https://xorg.freedesktop.org/archive/individual/lib/libXfixes-6.0.2.tar.gz",
+        "sha256": "041331b8e6e36038b3bf836785b6b175ec8515f964c9e4e3316b3bfed0f53ac7"
       },
       {
         "cmd": "unpack"

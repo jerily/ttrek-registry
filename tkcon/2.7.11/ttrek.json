@@ -23,11 +23,13 @@
     "tk": ">=8.6.18,<8.7.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "2b41a655959f772551a3f75c2bf313e54f08b18fef4632b78ef8e98a098605fe",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/wjoye/tkcon/archive/refs/tags/v2.7.11.tar.gz"
+        "url": "https://github.com/wjoye/tkcon/archive/refs/tags/v2.7.11.tar.gz",
+        "sha256": "957e2908b00accef13e6a18059cc898aa95c5b4ac4e561f1d55035e054925fdb"
       },
       {
         "cmd": "unpack"

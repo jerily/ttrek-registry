@@ -58,11 +58,13 @@
     "google-login"
   ],
   "url": "https://github.com/jerily/web-user",
+  "recipeChecksum": "cc1f0aa1362df3f3203219f7f63b5506cb831bd3f2447512e28128ccdd35f499",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-user/archive/refs/tags/v0.6.2.tar.gz"
+        "url": "https://github.com/jerily/web-user/archive/refs/tags/v0.6.2.tar.gz",
+        "sha256": "706704b782bf8f0ea3b1fe2fd6badd9661ab87ecc3196ef3544b41ecf14942bb"
       },
       {
         "cmd": "unpack"

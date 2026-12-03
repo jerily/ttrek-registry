@@ -32,11 +32,13 @@
     "blog"
   ],
   "url": "https://github.com/jerily/example-community",
+  "recipeChecksum": "b8d7f397984474d2fd0fe6afb111abe1fdc0c1c035b09a963fc9cf9399f6418a",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/example-community/releases/download/v0.3.0/example-community-0.3.0.tar.gz"
+        "url": "https://github.com/jerily/example-community/releases/download/v0.3.0/example-community-0.3.0.tar.gz",
+        "sha256": "042f0c860cf4c8afe144d008346b954cceb49b1f05be2927cb64b84cf27523da"
       },
       {
         "cmd": "unpack"

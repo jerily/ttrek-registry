@@ -12,9 +12,10 @@
 	},
 	"devDependencies": {
 	},
+	"recipeChecksum": "908adaed7b67190ec604ad1a8fbcf76d17696b6dc3abcdb5a54a03db90b6cb56",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/protocolbuffers/protobuf/archive/v21.9.zip" },
+			{ "cmd": "download", "url": "https://github.com/protocolbuffers/protobuf/archive/v21.9.zip", "sha256": "5babb8571f1cceafe0c18e13ddb3be556e87e12ceea3463d6b0d0064e6cc1ac3" },
 			{ "cmd": "unpack", "format": "zip" },
 			{ "cmd": "cd" },
 			{

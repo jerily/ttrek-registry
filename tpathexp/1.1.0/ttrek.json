@@ -10,11 +10,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "65421f9fa1e961cbc13297c32e762e3082509f7f6e37f2c19ea76d082c84d389",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tpathexp/releases/download/v1.1.0/tpathexp-1.1.0.tar.gz"
+        "url": "https://github.com/jerily/tpathexp/releases/download/v1.1.0/tpathexp-1.1.0.tar.gz",
+        "sha256": "546c01ea6552a7892fc4750c48ac5693ad1ceffb9b8422aec3d8ad4e14497a66"
       },
       {
         "cmd": "unpack"

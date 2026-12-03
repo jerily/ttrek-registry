@@ -11,11 +11,13 @@
     "tcl": ">=8.6.18,<10.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "2995f1b457d00116b937e6c777e1b4d81bdd71dece47b692b3a86414363ba0a3",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/tcllib/tcllib/2.0/tcllib-2.0.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/tcllib/tcllib/2.0/tcllib-2.0.tar.gz",
+        "sha256": "590263de0832ac801255501d003441a85fb180b8ba96265d50c4a9f92fde2534"
       },
       {
         "cmd": "unpack"

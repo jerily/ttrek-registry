@@ -15,9 +15,10 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "af1c6baad98418f886b148e0b4dd3c3c5bb30f1116b1d8935fd83031855f6c3f",
   "build": {
     "default": [
-      { "cmd": "download", "url": "https://github.com/jerily/snappy-tcl/releases/download/v1.0.5/snappy-tcl-1.0.5.tar.gz" },
+      { "cmd": "download", "url": "https://github.com/jerily/snappy-tcl/releases/download/v1.0.5/snappy-tcl-1.0.5.tar.gz", "sha256": "078287bfc96f5e5645dfa6c99896c8f2be3b3b515ff08627f75fcce02fda2269" },
       { "cmd": "unpack" },
       { "cmd": "cd" },
       {

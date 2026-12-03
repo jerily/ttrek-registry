@@ -16,11 +16,13 @@
     "zlib": "^1.3.2"
   },
   "devDependencies": {},
+  "recipeChecksum": "13282c10b4655110f5c0496da368b945291d6c675009bb761931489a2d5e1506",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/pnggroup/libpng/archive/refs/tags/v1.6.59.tar.gz"
+        "url": "https://github.com/pnggroup/libpng/archive/refs/tags/v1.6.59.tar.gz",
+        "sha256": "2540302a1844ad2b2b501977abecfa850f265f97b78f065a712ab4074a89f5b5"
       },
       {
         "cmd": "unpack"

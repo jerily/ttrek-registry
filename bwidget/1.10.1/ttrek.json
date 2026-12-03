@@ -23,11 +23,13 @@
     "tk": ">=8.6.18,<8.7.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "42cfc233a88c9c3d461f9e3a2c619eba7a7ce96a12348332d5ee15d493add9f7",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/tcltk/bwidget/archive/refs/tags/bwidget-1-10-1.tar.gz"
+        "url": "https://github.com/tcltk/bwidget/archive/refs/tags/bwidget-1-10-1.tar.gz",
+        "sha256": "f1eaa1cffd3b2ea9e09c4c73efb5103b77e21522270ea6617449874b0a40d6ed"
       },
       {
         "cmd": "unpack"

@@ -31,11 +31,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "b987485ec11cdeeca257018920ec40d70e64d81394ef8b796a986cfe4c110920",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://prdownloads.sourceforge.net/tcl/tk9.1.0-src.tar.gz"
+        "url": "https://prdownloads.sourceforge.net/tcl/tk9.1.0-src.tar.gz",
+        "sha256": "772ce7a97c07c2db4c957c93af7ab4dff4bd3037772836b6afbcd0974023b3d6"
       },
       {
         "cmd": "unpack"

@@ -40,11 +40,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "3624e528a785ab0988d8c438b49c4caa47997ad661d9d653080f0165ecde2194",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/petasis/tkdnd/archive/refs/tags/tkdnd-release-test-v2.9.5.tar.gz"
+        "url": "https://github.com/petasis/tkdnd/archive/refs/tags/tkdnd-release-test-v2.9.5.tar.gz",
+        "sha256": "7ab2d1d7c0f57a5dc7f6d5542895b44762a31a01621c9d7f80f3bbd67c7bcc39"
       },
       {
         "cmd": "unpack"

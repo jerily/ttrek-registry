@@ -9,11 +9,13 @@
   "scripts": {},
   "dependencies": {},
   "devDependencies": {},
+  "recipeChecksum": "cbb831d876c19381e183eaa5e68cff9aecc75288a7f49fa96fbbfa2488392f15",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/satdepsolver-cpp/archive/refs/tags/v0.6.0.tar.gz"
+        "url": "https://github.com/jerily/satdepsolver-cpp/archive/refs/tags/v0.6.0.tar.gz",
+        "sha256": "fd38937ceb56b17416d4d5e6c85a01ba63e7a3ce0c02e7da79453cd0a92fa274"
       },
       {
         "cmd": "unpack"

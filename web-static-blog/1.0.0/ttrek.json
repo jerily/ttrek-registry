@@ -27,11 +27,13 @@
     "static-site"
   ],
   "url": "https://github.com/jerily/web-static-blog",
+  "recipeChecksum": "3bf880c52fcd2922d1d72acc5b72ccdd1add23a829c52d41a1d2bdd4cf23b028",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-static-blog/archive/refs/tags/v1.0.0.tar.gz"
+        "url": "https://github.com/jerily/web-static-blog/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "7f85ee32d4806384dbd8a495aea862bc646063b24d443494ccb59133737346aa"
       },
       {
         "cmd": "unpack"

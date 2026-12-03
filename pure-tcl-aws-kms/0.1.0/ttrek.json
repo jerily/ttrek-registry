@@ -30,11 +30,13 @@
     "pure-tcl-aws-core": "^0.1.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "085fb3eb863e6e916a2bb9ec3c7bdea4e91945b9b6f1bd8fe571877d19272438",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/pure-tcl-aws-kms/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/jerily/pure-tcl-aws-kms/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "caf8e5c2af8f6763624ce6dac3afb2f7eda6895096837b0e2006d5307120a37f"
       },
       {
         "cmd": "unpack"

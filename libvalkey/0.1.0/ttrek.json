@@ -12,11 +12,13 @@
 	},
 	"devDependencies": {
 	},
+	"recipeChecksum": "4b8c326409d3682bffd7c398c8f622681a9d58bcdac5f0b63ff878f2c643052e",
 	"build": {
 		"default": [
 			{
 				"cmd": "download",
-				"url": "https://github.com/valkey-io/libvalkey/archive/1ce574c28ecf137329a410381ce03c453616a9f9.tar.gz"
+				"url": "https://github.com/valkey-io/libvalkey/archive/1ce574c28ecf137329a410381ce03c453616a9f9.tar.gz",
+				"sha256": "7945a365a976d555f32ead85da05bca0ab5b6b631c7e64fc2a5ed0574dc8b73a"
 			},
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },

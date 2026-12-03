@@ -12,11 +12,13 @@
     "cmark-gfm": "0.29.0-gfm.13"
   },
   "devDependencies": {},
+  "recipeChecksum": "fa1a923383ad66a2ce93a79edeb8cd0fff138a5d41964674bc1c8554f206da79",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/apnadkarni/tcl-cmark/archive/refs/tags/v1.1.tar.gz"
+        "url": "https://github.com/apnadkarni/tcl-cmark/archive/refs/tags/v1.1.tar.gz",
+        "sha256": "51eae293c77559585879a677f7a2256bd290ba650e473524c7797ee729124cf5"
       },
       {
         "cmd": "unpack"

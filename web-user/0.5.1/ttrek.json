@@ -37,11 +37,13 @@
     "authorization"
   ],
   "url": "https://github.com/jerily/web-user",
+  "recipeChecksum": "553162ad8024768c7839037ea88939fa79feafddcf5ad47dacdd4fc22ede04ca",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-user/releases/download/v0.5.1/web-user-0.5.1.tar.gz"
+        "url": "https://github.com/jerily/web-user/releases/download/v0.5.1/web-user-0.5.1.tar.gz",
+        "sha256": "ed8db705329c0d872d97a2dc4c9cedd785bfe3f3ac26f0a93db9d655d1060142"
       },
       {
         "cmd": "unpack"

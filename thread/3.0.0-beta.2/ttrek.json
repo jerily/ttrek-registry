@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "e6bfe343f9e9b8f1473ccdd89c47098648450a2c93559d85be26386e60cf4f80",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b2/thread3.0b2.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b2/thread3.0b2.tar.gz", "sha256": "000e6e6757876911168013bcd84758a3d95b7770ec2739972f0482142284166d" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

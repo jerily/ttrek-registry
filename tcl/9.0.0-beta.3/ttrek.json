@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "cc92ce4725fc24d9d1cbf781d216ccfb05f8fbf3750b53ebceaf4a224552b2e0",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/tcltk/tcl/archive/refs/tags/core-9-0-b3.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/tcltk/tcl/archive/refs/tags/core-9-0-b3.tar.gz", "sha256": "fcb89568ffbdb128c55249d83524a620735d2edeb7f4130ca88fc813c8fb4772" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

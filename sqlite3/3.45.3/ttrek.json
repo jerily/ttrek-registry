@@ -13,9 +13,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "0d651e779b287c9cc955d9fab5477497e37b44b04cbe8d13d9e15cc5393635ba",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/sqlite3.45.3.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/sqlite3.45.3.tar.gz", "sha256": "2d9bc07933afc5f4d49677bc5c2fdf0c8ef8026b721d52e16583389b26649d31" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

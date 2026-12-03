@@ -39,11 +39,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "14e1b0da9bd32291d71bf2c7f7d18f6b2ec9b7a827d227134248b8ade38334a0",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/wjoye/tkblt/archive/refs/tags/v3.2.23.tar.gz"
+        "url": "https://github.com/wjoye/tkblt/archive/refs/tags/v3.2.23.tar.gz",
+        "sha256": "753bef47e4c035c8721fa00137b5b1a27015799331ba1ced928d653c57364926"
       },
       {
         "cmd": "unpack"

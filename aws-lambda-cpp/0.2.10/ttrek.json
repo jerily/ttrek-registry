@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "a2cdc72284e5c753d515f04060255390235fa01824654e7ee07ba480a4fa0641",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/awslabs/aws-lambda-cpp/archive/refs/tags/v0.2.10.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/awslabs/aws-lambda-cpp/archive/refs/tags/v0.2.10.tar.gz", "sha256": "fee8e465ac63efaa6252aa2a108183ef174cbc5ed3e56e4de4986846f89a76ee" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

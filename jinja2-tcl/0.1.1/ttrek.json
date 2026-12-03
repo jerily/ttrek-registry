@@ -12,11 +12,13 @@
     "cjson": "^1.7.19"
   },
   "devDependencies": {},
+  "recipeChecksum": "2ad35f121e3a137f81695afa40f208cc28c5bb9c8204e24e25049c16a23d9771",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/jinja2-tcl/archive/refs/tags/v0.1.1.tar.gz"
+        "url": "https://github.com/jerily/jinja2-tcl/archive/refs/tags/v0.1.1.tar.gz",
+        "sha256": "d7fdf8354b0b64fbaaa510ea22f9b4b72c4e26059ef57aa215ebdc93def94d75"
       },
       {
         "cmd": "unpack"

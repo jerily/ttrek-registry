@@ -14,11 +14,13 @@
   "description": "Markdown discussions with a visual editor and authenticated posting.",
   "tags": ["tcl", "web", "forum", "markdown", "community"],
   "url": "https://github.com/jerily/web-forum",
+  "recipeChecksum": "e5e9aba70e26f22f5075a1cbfc2c1da71f7df70fa11c47a47477638bfe46e62f",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-forum/releases/download/v0.1.10/web-forum-0.1.10.tar.gz"
+        "url": "https://github.com/jerily/web-forum/releases/download/v0.1.10/web-forum-0.1.10.tar.gz",
+        "sha256": "b0489fc068adf61b0d92e2c415bfcca971815450a2912a337599217230a2a045"
       },
       {
         "cmd": "unpack"

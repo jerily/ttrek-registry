@@ -12,11 +12,13 @@
     "openssl": "^3.5.9"
   },
   "devDependencies": {},
+  "recipeChecksum": "3656a71b3142707b68c6279cfb8c9e34d79ad1654b3390600a5f9a0fd956d105",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz"
+        "url": "https://github.com/libgit2/libgit2/archive/refs/tags/v1.9.7.tar.gz",
+        "sha256": "1a4fbe7589e814777ae76b64734ad80f4ecad22cd33a22682a2aaea4ae5375e7"
       },
       {
         "cmd": "unpack"

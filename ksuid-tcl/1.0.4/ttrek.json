@@ -14,11 +14,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "35eae784b13a037d86a7f631519532e2e8434ebd19de783fa0c2facbf992168e",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/ksuid-tcl/archive/refs/tags/v1.0.4.tar.gz"
+        "url": "https://github.com/jerily/ksuid-tcl/archive/refs/tags/v1.0.4.tar.gz",
+        "sha256": "47cdf60e5bd0dfebb89a3ec3d0d8251a92f3952db91d2755d587dac3bb91e3b2"
       },
       {
         "cmd": "unpack"

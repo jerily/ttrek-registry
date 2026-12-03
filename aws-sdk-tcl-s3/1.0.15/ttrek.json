@@ -11,11 +11,13 @@
     "aws-sdk-cpp-s3": "1.11.924"
   },
   "devDependencies": {},
+  "recipeChecksum": "10ee3e6ec8497aeb9bd453ca05497b0ff57fb11314e327155297bc8d1fc6fbe5",
   "build": {
     "default": [
       {
         "cmd": "download",
         "url": "https://github.com/jerily/aws-sdk-tcl/archive/refs/tags/v1.0.15.tar.gz",
+        "sha256": "5f7437294aa0a26213b8fe882ebc3e4dd51b4f752a4f6d0d26fe15677419f638",
         "filename": "aws-sdk-tcl-1.0.15.tar.gz"
       },
       {

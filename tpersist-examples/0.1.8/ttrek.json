@@ -11,11 +11,13 @@
     "tpersist": "^0.1.8",
     "tpersist-sqlite": "^0.1.8"
   },
+  "recipeChecksum": "e6671bb4485ca68111381053bccba83543a7abdc404792c00ff1b746d488721a",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tpersist-examples/archive/refs/tags/v0.1.8.tar.gz"
+        "url": "https://github.com/jerily/tpersist-examples/archive/refs/tags/v0.1.8.tar.gz",
+        "sha256": "db225ad647b6ce9c6754e998c9f0f7d62bb465705ce183d1a7d6e7c5ed780a8c"
       },
       {
         "cmd": "unpack"

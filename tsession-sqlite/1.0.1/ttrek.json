@@ -13,11 +13,13 @@
   "description": "SQLite session persistence for tsession, with tenant isolation and shared transactions.",
   "tags": ["tcl", "web", "sessions", "sqlite", "sql", "persistence"],
   "url": "https://github.com/jerily/tsession-sqlite",
+  "recipeChecksum": "d2fb73b438142c9b439e099c1aab3a4e4c7ace1dcc15e7c7fca4f697bca5a78b",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tsession-sqlite/releases/download/v1.0.1/tsession-sqlite-1.0.1.tar.gz"
+        "url": "https://github.com/jerily/tsession-sqlite/releases/download/v1.0.1/tsession-sqlite-1.0.1.tar.gz",
+        "sha256": "8232a57148f6fdac0718b5c6fe9a5d7b49e64118a4982068f48d5d8de5441ef6"
       },
       {
         "cmd": "unpack"

@@ -19,11 +19,13 @@
     "libfyaml": "1.0.0-rc2"
   },
   "devDependencies": {},
+  "recipeChecksum": "24428d4645a6ffda347fe67250866577146edd2ab87715fb9d674d88a0767c7c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tyaml/releases/download/v0.1.0/tyaml-0.1.0.tar.gz"
+        "url": "https://github.com/jerily/tyaml/releases/download/v0.1.0/tyaml-0.1.0.tar.gz",
+        "sha256": "93d65adf09b25457fb9ce3f3c96ea4739fc720bc37613de34d80e55f911ee623"
       },
       {
         "cmd": "unpack"

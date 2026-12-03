@@ -19,11 +19,13 @@
     "libgit2": "^1.9.7"
   },
   "devDependencies": {},
+  "recipeChecksum": "25e5bacc54549ed870c34d366c8b7a115bfeb8743553ec238bd89ab3a3f5c113",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tgit2/releases/download/v0.1.0/tgit2-0.1.0.tar.gz"
+        "url": "https://github.com/jerily/tgit2/releases/download/v0.1.0/tgit2-0.1.0.tar.gz",
+        "sha256": "0b34a362e2443a730504307c83f88df46ba29122552df771676202d508350cf6"
       },
       {
         "cmd": "unpack"

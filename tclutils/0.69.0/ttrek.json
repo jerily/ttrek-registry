@@ -518,11 +518,13 @@
     "sqlite3": "^3.45.3"
   },
   "devDependencies": {},
+  "recipeChecksum": "136c4c251392fff60579bf3cd02b7dc4f7455070a9382160b1341b1009b3669a",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/gregnix/tclutils/archive/9718efd68f9255752e940ca869262e9be85750c3.tar.gz"
+        "url": "https://github.com/gregnix/tclutils/archive/9718efd68f9255752e940ca869262e9be85750c3.tar.gz",
+        "sha256": "864ced9395193f075d70330e68e3694d267d104f69de48e122cf31c78b2188f8"
       },
       {
         "cmd": "unpack"

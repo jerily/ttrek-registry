@@ -36,11 +36,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "4872239a3a11011cf8a878064b2883ccbc4a81e9e4b8e67e1a8e823e51f0c459",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://xorg.freedesktop.org/archive/individual/lib/libXcursor-1.2.3.tar.gz"
+        "url": "https://xorg.freedesktop.org/archive/individual/lib/libXcursor-1.2.3.tar.gz",
+        "sha256": "74e72da27e61cc2cfd2e267c14f500ea47775850048ee0b00362a55c9b60ee9b"
       },
       {
         "cmd": "unpack"

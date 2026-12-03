@@ -25,11 +25,13 @@
     "libwebp": "^1.6.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "2af389a256a9be96d2804028745b5ccc5c50530dba032f515821a007df653102",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/libgd/libgd/releases/download/gd-2.3.3/libgd-2.3.3.tar.gz"
+        "url": "https://github.com/libgd/libgd/releases/download/gd-2.3.3/libgd-2.3.3.tar.gz",
+        "sha256": "dd3f1f0bb016edcc0b2d082e8229c822ad1d02223511997c80461481759b1ed2"
       },
       {
         "cmd": "unpack"

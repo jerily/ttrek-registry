@@ -26,11 +26,13 @@
     "sqlite"
   ],
   "url": "https://github.com/jerily/web-blog",
+  "recipeChecksum": "3453373ff7398c33737e6ff6d73ce6c8c3aa430291969dfbef52b12b3b2c18aa",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-blog/archive/refs/tags/v1.0.0.tar.gz"
+        "url": "https://github.com/jerily/web-blog/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "c8182eda777879a6f14a0f66c827b53d4cef1f9b0bc87f0ae568e6abc6c47248"
       },
       {
         "cmd": "unpack"

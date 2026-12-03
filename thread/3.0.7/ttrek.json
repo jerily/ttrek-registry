@@ -11,11 +11,13 @@
     "tcl": "^9.1.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "c995c44516a4b14da10b0141eed1c65356fbaeff97e9878a0475b12d18b39627",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://prdownloads.sourceforge.net/tcl/thread3.0.7.tar.gz"
+        "url": "https://prdownloads.sourceforge.net/tcl/thread3.0.7.tar.gz",
+        "sha256": "96949455eb7a3d14b5ac9d9501c5186f9c4f434b87c90a10c2ad008384b45f43"
       },
       {
         "cmd": "unpack"

@@ -27,11 +27,13 @@
     "thread-naviserver": "=2.8.13"
   },
   "devDependencies": {},
+  "recipeChecksum": "0ec14aee5bb50abc08056a2865dae9e6452f9de29a6ca0b883127b020834eb86",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/openacs/openacs-core/archive/refs/tags/openacs-5-10-1-final.tar.gz"
+        "url": "https://github.com/openacs/openacs-core/archive/refs/tags/openacs-5-10-1-final.tar.gz",
+        "sha256": "c256b04b11e0ff453695c4e897b0894df9468d7c844d72cd3647fe2bdc98917f"
       },
       {
         "cmd": "unpack"

@@ -15,9 +15,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "143643772f06766074380102c619a3d79c6239e781048968c6d7edc621f80cc9",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/tconfig/archive/refs/tags/v1.0.0.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/tconfig/archive/refs/tags/v1.0.0.tar.gz", "sha256": "1d7b5110a2a96eb793cd733f42c4f06cc81854b0f77e57eb1306aaac1aff9e0c" },
 			{ "cmd":  "unpack" },
 			{ "cmd": "cd", "dirname": "$SOURCE_DIR" },
 			{ "cmd": "make_install",

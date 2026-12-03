@@ -21,11 +21,13 @@
   "description": "Community example mounting accounts, Markdown forum, wiki and blog.",
   "tags": ["tcl", "example", "web", "community", "forum", "wiki", "blog"],
   "url": "https://github.com/jerily/example-community",
+  "recipeChecksum": "442b8693cadca20aa9656e00259723d24614c284187b40d7b5606c1c865cc62e",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/example-community/releases/download/v0.2.2/example-community-0.2.2.tar.gz"
+        "url": "https://github.com/jerily/example-community/releases/download/v0.2.2/example-community-0.2.2.tar.gz",
+        "sha256": "7b7920067705551b23cdb2c86c8ad0c8e1cda95e132570721c1c36bc8a2556a0"
       },
       {
         "cmd": "unpack"

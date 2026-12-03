@@ -12,11 +12,13 @@
     "curl": "^8.7.1"
   },
   "devDependencies": {},
+  "recipeChecksum": "3a8293c45f7debdd8618973b4cb5ad7b8b465b6331a8e12ec1e6f88eb9d47cfc",
   "build": {
     "default": [
       {
         "cmd": "download",
         "url": "https://github.com/aws/aws-sdk-cpp/archive/refs/tags/1.11.924.tar.gz",
+        "sha256": "74f9c31fc308a35b25323e2dc81317825e1b136ce539e48aa62f7b0acb2af0d9",
         "filename": "aws-sdk-cpp-1.11.924.tar.gz"
       },
       {
@@ -26,6 +28,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-crt-cpp/archive/refs/tags/v0.44.2.tar.gz",
+        "sha256": "5d959527f1e91db1410627755fc9a2c9eb371346eb0a0a0a0debbed4bd316669",
         "filename": "aws-crt-cpp-v0.44.2.tar.gz"
       },
       {
@@ -36,6 +39,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-auth/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "12a29eb62c61cef4b38c90d4f0dd2657dc585a15c138d60941d6f20c1ad3b12d",
         "filename": "aws-c-auth-v1.0.0.tar.gz"
       },
       {
@@ -46,6 +50,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-cal/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "9c6d424d206dd7822aa44fa39ce31575dcbaa83133620abdac8e56e4cea9667c",
         "filename": "aws-c-cal-v1.0.0.tar.gz"
       },
       {
@@ -56,6 +61,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-common/archive/refs/tags/v1.0.3.tar.gz",
+        "sha256": "3c204c2a457b0282dd7d1e7edf14ff81bced6928199d12839103e2d4311893a7",
         "filename": "aws-c-common-v1.0.3.tar.gz"
       },
       {
@@ -66,6 +72,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-compression/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "d8e934da2086bfec41f97a0cff749d926f66ccb90f2052f1d70841916c1bf4d7",
         "filename": "aws-c-compression-v1.0.0.tar.gz"
       },
       {
@@ -76,6 +83,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-event-stream/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "c3817ab04bf9c70fa3582a31243666a9a643ebe45f121f58d5fef5ff4787f8e0",
         "filename": "aws-c-event-stream-v1.0.0.tar.gz"
       },
       {
@@ -86,6 +94,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-http/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "1540c7b51be730ee1efecabe2b6fc95c5021ab3458a8da98beb12bfd3e8eb6e9",
         "filename": "aws-c-http-v1.1.0.tar.gz"
       },
       {
@@ -96,6 +105,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-io/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "a437ec3b5929582d79f43904e4939626db19d6fd30c44cb16841bc70c7d6548b",
         "filename": "aws-c-io-v1.1.0.tar.gz"
       },
       {
@@ -106,6 +116,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-mqtt/archive/refs/tags/v1.1.2.tar.gz",
+        "sha256": "7ef8f2a031992cc42564bba4e3f937fec925247051da6e0c730aa964639d284f",
         "filename": "aws-c-mqtt-v1.1.2.tar.gz"
       },
       {
@@ -116,6 +127,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-s3/archive/refs/tags/v1.3.1.tar.gz",
+        "sha256": "95a3a100c1259990a5272bef9ffcbc92afe9afd5e0d112f4d496fd5673fbfa9a",
         "filename": "aws-c-s3-v1.3.1.tar.gz"
       },
       {
@@ -126,6 +138,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-c-sdkutils/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "ddf9d09ba137ad0697afe1c09f5d778d6b2f1aadb277dffd231ff615ae34bc82",
         "filename": "aws-c-sdkutils-v1.0.0.tar.gz"
       },
       {
@@ -136,6 +149,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-checksums/archive/refs/tags/v1.0.1.tar.gz",
+        "sha256": "b24d4896e8406ddff8080037936c86d539929369918265694bedcb887cbe602b",
         "filename": "aws-checksums-v1.0.1.tar.gz"
       },
       {
@@ -146,6 +160,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/aws-lc/archive/refs/tags/v5.11.0.tar.gz",
+        "sha256": "8cb24c6e6be1fa7ff05075c4560ca8b537a7ef48f9e6f465af4ea455794d74f4",
         "filename": "aws-lc-v5.11.0.tar.gz"
       },
       {
@@ -156,6 +171,7 @@
       {
         "cmd": "download",
         "url": "https://github.com/awslabs/s2n/archive/refs/tags/v1.7.11.tar.gz",
+        "sha256": "c3894e86bc09c1923f9ed42edc310d8dd1ca4d0461f037acc56762a274ebe2b1",
         "filename": "s2n-v1.7.11.tar.gz"
       },
       {

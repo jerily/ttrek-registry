@@ -17,11 +17,13 @@
     "tcllib": "^2.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "5c4818d3e9856a6b91f1dd31d3bf13cda735d32754f9aa537c05751e28d41aa4",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/tcltk/tklib/archive/refs/tags/tklib-0.9.tar.gz"
+        "url": "https://github.com/tcltk/tklib/archive/refs/tags/tklib-0.9.tar.gz",
+        "sha256": "4709f591ed24c27b1b2b4333f07e5182fe28cab651214038186aa1d5bb5a9b99"
       },
       {
         "cmd": "unpack"

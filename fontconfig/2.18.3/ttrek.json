@@ -13,11 +13,13 @@
     "gperf": "^3.3.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "bb34b9939ac65c4e22b4a24a59fe8edcc70d6a552497b526af832bca5a4f7c28",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.18.3/fontconfig-2.18.3.tar.xz"
+        "url": "https://gitlab.freedesktop.org/api/v4/projects/890/packages/generic/fontconfig/2.18.3/fontconfig-2.18.3.tar.xz",
+        "sha256": "4f7b554a38cdf78c033f666c8871f3749e14a094f65a07f630c91ed0b43d35e3"
       },
       {
         "cmd": "unpack"

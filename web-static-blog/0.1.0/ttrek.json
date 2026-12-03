@@ -14,11 +14,13 @@
   "description": "Read-only Markdown blog served from a directory with Jinja templates.",
   "tags": ["tcl", "web", "blog", "markdown", "static-site"],
   "url": "https://github.com/jerily/web-static-blog",
+  "recipeChecksum": "9755b03c7028ae66facc232a2e1b4877e5fab8940c3638a56af5ad5a688a70a9",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-static-blog/archive/e92656bdb25e25dde636db673390ccd470c4fc28.tar.gz"
+        "url": "https://github.com/jerily/web-static-blog/archive/e92656bdb25e25dde636db673390ccd470c4fc28.tar.gz",
+        "sha256": "460a830ec67f16d2ca504eadf13b85b8c5e4485f967971ff3c258939296be759"
       },
       {
         "cmd": "unpack"

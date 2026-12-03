@@ -14,9 +14,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "a7685435c0eeaebadbd1a8d322cf4773f5959728cbfdc7ff826ba72aa73b4102",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcodbc1.1.8.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcodbc1.1.8.tar.gz", "sha256": "b54175bd3600bb20994d73124a41257bb3b5926f0ae1c22a004d32d734d16379" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

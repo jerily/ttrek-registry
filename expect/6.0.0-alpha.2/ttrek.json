@@ -22,11 +22,13 @@
     "tcl": ">=8.6.18,<10.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "3575cbf9c6c7b23314006151d0a5b0c7ecc8de0290576f9821097c17761beb52",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/tcltk-depot/expect/archive/refs/tags/v6.0a2.tar.gz"
+        "url": "https://github.com/tcltk-depot/expect/archive/refs/tags/v6.0a2.tar.gz",
+        "sha256": "2d509d27a446fb239c9d59410f9e0ffbd1f70315d3783962a27f34b2676a437f"
       },
       {
         "cmd": "unpack"

@@ -11,11 +11,13 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "c48b8803699c1e0dbadfdec0f0ad80adb157572e043413ced2d65a50c431055c",
 	"build": {
 		"default": [
 			{
 				"cmd": "download",
-				"url": "https://www.openssl.org/source/openssl-3.0.14.tar.gz"
+				"url": "https://www.openssl.org/source/openssl-3.0.14.tar.gz",
+				"sha256": "eeca035d4dd4e84fc25846d952da6297484afa0650a6f84c682e39df3a4123ca"
 			},
 			{ "cmd": "unpack" },
 			{ "cmd": "cd", "dirname": "$SOURCE_DIR" },

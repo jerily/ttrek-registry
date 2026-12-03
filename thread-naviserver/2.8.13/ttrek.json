@@ -12,11 +12,13 @@
     "naviserver": "=5.1.1"
   },
   "devDependencies": {},
+  "recipeChecksum": "79b16584cfeefe6f910bc5945a82c3f56859804ed1ec4532dde40f15bef9729b",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://prdownloads.sourceforge.net/tcl/tcl8.6.18-src.tar.gz"
+        "url": "https://prdownloads.sourceforge.net/tcl/tcl8.6.18-src.tar.gz",
+        "sha256": "14f9af32b1767ff718477a8f974ad03c34341097e6b43f4ce54644ee974e268e"
       },
       {
         "cmd": "unpack"

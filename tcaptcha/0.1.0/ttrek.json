@@ -18,11 +18,13 @@
     "twebserver": "^1.47.57"
   },
   "devDependencies": {},
+  "recipeChecksum": "107ba3d8236a334cf4fbf4461e389faab97c272fdc95381c22aa6edc7b511f24",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tcaptcha/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/jerily/tcaptcha/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "59d9d67e045a508fdff12ea7d5aa4de30c3ff019755ccb7282991afc19baebb7"
       },
       {
         "cmd": "unpack"

@@ -14,11 +14,13 @@
   "languages": ["TCL"],
   "tags": ["tcl", "web", "sessions", "sqlite", "sql", "persistence"],
   "url": "https://github.com/jerily/tsession-sqlite",
+  "recipeChecksum": "8c64c35879da5cb77514b8e727118d3c98fcf34071f25ab94569c81395197360",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tsession-sqlite/releases/download/v1.0.2/tsession-sqlite-1.0.2.tar.gz"
+        "url": "https://github.com/jerily/tsession-sqlite/releases/download/v1.0.2/tsession-sqlite-1.0.2.tar.gz",
+        "sha256": "112079d84afc23fcd1379296a2d62e20a5fa3e98213bb8912982ae6255ff7822"
       },
       {
         "cmd": "unpack"

@@ -22,11 +22,13 @@
   "description": "Local personal-site example using twebserver, web-wiki, web-blog, and SQLite.",
   "tags": ["tcl", "example", "web", "website", "wiki", "blog", "sqlite"],
   "url": "https://github.com/jerily/example-personal-site",
+  "recipeChecksum": "59790de2808fbe9552fe50bee65920159835904bdd7d220588f254ff02a9ebc9",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/example-personal-site/releases/download/v0.1.2/example-personal-site-0.1.2.tar.gz"
+        "url": "https://github.com/jerily/example-personal-site/releases/download/v0.1.2/example-personal-site-0.1.2.tar.gz",
+        "sha256": "8751408ab157291eb706296ff479cebd63440b1fe86dbb55228338948dee26db"
       },
       {
         "cmd": "unpack"

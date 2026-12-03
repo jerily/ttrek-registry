@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "09c24b3ec499d323db2b28e6834b711f557196f159e80f58f0cf69e8aeb31d6f",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/8.6.14/thread2.8.9.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/8.6.14/thread2.8.9.tar.gz", "sha256": "2965a0088d8f9d2ba2fc14c53870e8e0f270e1659efa1e110efa03f440c09322" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

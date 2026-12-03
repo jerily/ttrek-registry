@@ -14,9 +14,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "7045486626144b9284defc326b509af3e4077eed678d9fe49993148a4c217741",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/tink-tcl/archive/refs/tags/v20240704.0.2.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/tink-tcl/archive/refs/tags/v20240704.0.2.tar.gz", "sha256": "274afa1ad805bd8196ca6090c2f181ea5b66503c8c08ee152a7a8373a7a3f95e" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

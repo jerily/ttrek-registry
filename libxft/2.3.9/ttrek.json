@@ -28,11 +28,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "940d99357bc3666ba6e19df575ea70a170abf32d533bb7d2307b98db32c78a1c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://xorg.freedesktop.org/archive/individual/lib/libXft-2.3.9.tar.xz"
+        "url": "https://xorg.freedesktop.org/archive/individual/lib/libXft-2.3.9.tar.xz",
+        "sha256": "60a25b78945ed6932635b3bb1899a517d31df7456e69867ffba27f89ff3976f5"
       },
       {
         "cmd": "unpack"

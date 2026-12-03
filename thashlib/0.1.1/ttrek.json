@@ -20,11 +20,13 @@
     "openssl": "^3.0.13"
   },
   "devDependencies": {},
+  "recipeChecksum": "94d07b762ee00e383a1951390c016b88402f4f57d4c1efc1fd845a605e565e3a",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/thashlib/archive/refs/tags/v0.1.1.tar.gz"
+        "url": "https://github.com/jerily/thashlib/archive/refs/tags/v0.1.1.tar.gz",
+        "sha256": "ef1d3dc071ced6878b437ac773331ceb2c4201039d0eb9837f38fe8b975bc107"
       },
       {
         "cmd": "unpack"

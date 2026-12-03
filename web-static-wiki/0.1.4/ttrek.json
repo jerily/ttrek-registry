@@ -17,11 +17,13 @@
   "description": "Read-only Markdown wiki with directory or SQL storage and explicit synchronization.",
   "tags": ["tcl", "web", "wiki", "markdown", "static-site"],
   "url": "https://github.com/jerily/web-static-wiki",
+  "recipeChecksum": "67fd3dc1569f3ee60acc89a3e327580ea8deb6bd31ea0c218ca97c08cc15cd92",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-static-wiki/archive/refs/tags/v0.1.4.tar.gz"
+        "url": "https://github.com/jerily/web-static-wiki/archive/refs/tags/v0.1.4.tar.gz",
+        "sha256": "30f08be88a8bbd468cf346d3dac28ee3bc741e53dbf079381058ffd5f0988597"
       },
       {
         "cmd": "unpack"

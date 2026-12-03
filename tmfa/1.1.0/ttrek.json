@@ -15,11 +15,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "2c6be4abcd26b2f36847f691e99574daf1579ee4661269ca45ed163337a0fc4e",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tmfa/archive/refs/tags/v1.1.0.tar.gz"
+        "url": "https://github.com/jerily/tmfa/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "c3afead55edf52c276188e50452986a65dc20d4485008d9de5245e15ea9c8e78"
       },
       {
         "cmd": "unpack"

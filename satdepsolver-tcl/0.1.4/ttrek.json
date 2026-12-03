@@ -1,0 +1,66 @@
+{
+  "name": "satdepsolver-tcl",
+  "license": "BSD-3-Clause",
+  "description": "Tcl binding for SAT-based package dependency resolution.",
+  "languages": [
+    "C++",
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "dependencies",
+    "package-management",
+    "sat",
+    "solver"
+  ],
+  "url": "https://github.com/jerily/satdepsolver-tcl",
+  "version": "0.1.4",
+  "scripts": {},
+  "dependencies": {
+    "tcl": ">=9.0.0,<10.0.0",
+    "satdepsolver": "=0.6.0"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "41e97a72be1dbaeb2bce3273b6e97a512b7dc3aefac4a621835582cf4212aa50",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/satdepsolver-tcl/archive/refs/tags/v0.1.4.tar.gz",
+        "sha256": "76620390d0f8709d51521e2cfc20fef37c9823a1606660a9eb39f5c474977d1e"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "CMAKE_PREFIX_PATH",
+            "value": "$INSTALL_DIR"
+          },
+          {
+            "name": "CMAKE_INSTALL_LIBDIR",
+            "value": "lib"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make",
+        "config": "Release",
+        "parallel": true
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}

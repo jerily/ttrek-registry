@@ -22,11 +22,13 @@
     "tcl": ">=8.6.18,<8.7.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "3ddf827127f684b72a2c19ed09829e6e2ac840dd7bed864f3d46d3eccad031d2",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://deb.debian.org/debian/pool/main/t/tclvfs/tclvfs_1.4.2~20230906.orig.tar.gz"
+        "url": "https://deb.debian.org/debian/pool/main/t/tclvfs/tclvfs_1.4.2~20230906.orig.tar.gz",
+        "sha256": "f9375c1308b94a06d27eccdc94626af217a5101ee518ead2d906c930b78d0f0e"
       },
       {
         "cmd": "unpack"
@@ -34,6 +36,7 @@
       {
         "cmd": "download",
         "url": "https://deb.debian.org/debian/pool/main/t/tclvfs/tclvfs_1.4.2~20230906.orig-tclconfig.tar.gz",
+        "sha256": "9cf2f3439571cf29a7ddd32d66899dde22c9bc746a6ebdd0dfacaa60b2e292fe",
         "filename": "tclconfig.tar.gz"
       },
       {

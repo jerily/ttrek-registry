@@ -16,11 +16,13 @@
   "description": "Read-only Markdown wiki served from a directory with Jinja templates.",
   "tags": ["tcl", "web", "wiki", "markdown", "static-site"],
   "url": "https://github.com/jerily/web-static-wiki",
+  "recipeChecksum": "41009f2ea1e98c51f572c1776cd9c71c58c4e2ea53b9ebd6168fa611017b929c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-static-wiki/archive/refs/tags/v0.1.2.tar.gz"
+        "url": "https://github.com/jerily/web-static-wiki/archive/refs/tags/v0.1.2.tar.gz",
+        "sha256": "10ef661090998e222e23dafd65312fdf267ff311ffa160146991eb05462e12eb"
       },
       {
         "cmd": "unpack"

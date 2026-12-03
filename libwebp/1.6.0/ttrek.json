@@ -15,11 +15,13 @@
   "scripts": {},
   "dependencies": {},
   "devDependencies": {},
+  "recipeChecksum": "799b8a9bc7392b706247ef50f14e3971f846e4574f2c578abc14fd62b957886f",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz"
+        "url": "https://storage.googleapis.com/downloads.webmproject.org/releases/webp/libwebp-1.6.0.tar.gz",
+        "sha256": "e4ab7009bf0629fd11982d4c2aa83964cf244cffba7347ecd39019a9e38c4564"
       },
       {
         "cmd": "unpack"

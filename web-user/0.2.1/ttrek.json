@@ -27,11 +27,13 @@
   "description": "Email/password accounts, recovery and authenticator MFA for Tcl sites.",
   "tags": ["tcl", "web", "authentication", "accounts", "mfa"],
   "url": "https://github.com/jerily/web-user",
+  "recipeChecksum": "cc91aa9f1cf85c49d2f5e614bf558ac8a0f810a5f8d513a4cbe2cf21feb189e8",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-user/releases/download/v0.2.1/web-user-0.2.1.tar.gz"
+        "url": "https://github.com/jerily/web-user/releases/download/v0.2.1/web-user-0.2.1.tar.gz",
+        "sha256": "74e55a9c8fb75a1f89bc027c769158cf6a10887f5ece1b77a95a40c92e11b904"
       },
       {
         "cmd": "unpack"

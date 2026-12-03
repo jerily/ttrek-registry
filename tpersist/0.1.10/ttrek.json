@@ -22,11 +22,13 @@
     "tjson": "^1.0.30"
   },
   "devDependencies": {},
+  "recipeChecksum": "983238884e674c166413373db61b1155658886d5a04bf8d5345c0501bd517b8c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tpersist/archive/refs/tags/v0.1.10.tar.gz"
+        "url": "https://github.com/jerily/tpersist/archive/refs/tags/v0.1.10.tar.gz",
+        "sha256": "1c1bcfb28c782e828453e1991326ce802f93aa0393dacaacc74a36592c33d7d7"
       },
       {
         "cmd": "unpack"

@@ -12,11 +12,13 @@
     "aws-sdk-cpp-s3": "1.11.924"
   },
   "devDependencies": {},
+  "recipeChecksum": "b3db42d211d279800516b074c644bf6462983ecb1785322fa27a78e1160a3b7e",
   "build": {
     "default": [
       {
         "cmd": "download",
         "url": "https://github.com/aws/aws-sdk-cpp/archive/refs/tags/1.11.924.tar.gz",
+        "sha256": "74f9c31fc308a35b25323e2dc81317825e1b136ce539e48aa62f7b0acb2af0d9",
         "filename": "aws-sdk-cpp-1.11.924.tar.gz"
       },
       {
@@ -29,6 +31,7 @@
       {
         "cmd": "download",
         "url": "https://raw.githubusercontent.com/jerily/ttrek-registry/main/aws-sdk-cpp/1.11.924/service-build/CMakeLists.txt",
+        "sha256": "80ea1a974ce36551cec8a0d262497872dc8143336d9e887f27e1c5b703f0817c",
         "filename": "aws-sdk-cpp-service-1.11.924/CMakeLists.txt"
       },
       {

@@ -14,9 +14,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "a779feb98526960b6a7b2bccb7661d1c872cb70ac6a0ef22e512e5e1699c72a1",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcpostgres1.1.8.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcpostgres1.1.8.tar.gz", "sha256": "1b2e206c47750a095c3ee5e617f5a16838824f5ff02f135e3ad705fb0bb8ca5f" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

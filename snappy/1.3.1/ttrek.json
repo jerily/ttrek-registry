@@ -9,9 +9,10 @@
   "scripts": {},
   "dependencies": {},
   "devDependencies": {},
+  "recipeChecksum": "897c5651c36d99ac272327d20baf7eeef6e17ee0f33d7d313ba86cab72f46904",
   "build": {
     "default": [
-      { "cmd": "download", "url": "https://github.com/google/snappy/archive/refs/tags/1.3.1.tar.gz" },
+      { "cmd": "download", "url": "https://github.com/google/snappy/archive/refs/tags/1.3.1.tar.gz", "sha256": "893f708a0bf4b5529d555ffcee390e940e932fcf90261f682604475a76cd0247" },
       { "cmd": "unpack" },
       { "cmd": "cd" },
       {
