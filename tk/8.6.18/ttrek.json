@@ -29,11 +29,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "bb88e2e1e91db92c5ad64e75ec412d85d6d5bbdcb4d8a9f8afa3b51fd3a5b3c1",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://prdownloads.sourceforge.net/tcl/tk8.6.18-src.tar.gz"
+        "url": "https://prdownloads.sourceforge.net/tcl/tk8.6.18-src.tar.gz",
+        "sha256": "95cd528a80f5e4bdb557af9b14a7197d6860793a3894e25e7c9fad2ed05d4c3c"
       },
       {
         "cmd": "unpack"

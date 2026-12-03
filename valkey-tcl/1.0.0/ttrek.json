@@ -13,9 +13,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "dfc04c8079edb371f406d6cccf435eb4b96cf325329311e8a709568bb0f71b44",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/valkey-tcl/archive/refs/tags/v1.0.0.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/valkey-tcl/archive/refs/tags/v1.0.0.tar.gz", "sha256": "6fa8a459b994318e756dd948e452dba098c37b416f80e566cab3a103be1ab4ef" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

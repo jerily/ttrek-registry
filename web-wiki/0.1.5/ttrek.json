@@ -23,11 +23,13 @@
     "sqlite"
   ],
   "url": "https://github.com/jerily/web-wiki",
+  "recipeChecksum": "b2da808fc84953bf41d0e3142be549750c4c14b3d41d832ddd4c0655ef2f05ed",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-wiki/releases/download/v0.1.5/web-wiki-0.1.5.tar.gz"
+        "url": "https://github.com/jerily/web-wiki/releases/download/v0.1.5/web-wiki-0.1.5.tar.gz",
+        "sha256": "3aac94effc1565e696ff20865f5c4f8a99b66715cb561cf3bede8d52285a08e9"
       },
       {
         "cmd": "unpack"

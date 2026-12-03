@@ -11,11 +11,13 @@
     "openssl": "^3.5.9"
   },
   "devDependencies": {},
+  "recipeChecksum": "bc9b5619026f8954eccd4ab4202f353969e1fe23aaa100ea44c089195bf4eabe",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://ftp.postgresql.org/pub/source/v16.15/postgresql-16.15.tar.gz"
+        "url": "https://ftp.postgresql.org/pub/source/v16.15/postgresql-16.15.tar.gz",
+        "sha256": "4f200ca23dfb120ff9838f13ce06014aad1d3c432d16ee9f93ab2000c0eeef7b"
       },
       { "cmd": "unpack" },
       { "cmd": "cd" },

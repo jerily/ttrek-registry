@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "ab78646bd0055a2198b03e1c873312853997a9ce4a66d8f7c25c6d155fbe104b",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/tjson/archive/refs/tags/v1.0.15.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/tjson/archive/refs/tags/v1.0.15.tar.gz", "sha256": "472a66768a241610ced7b3276139f2367634f749568dac1fca01592cdc87ee33" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

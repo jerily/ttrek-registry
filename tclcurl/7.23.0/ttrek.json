@@ -24,11 +24,13 @@
     "curl": "^8.23.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "76023471ec9a7a0e7746e7dbb46f4db4a99b8552e7756d150c83e90b2cdfa9c3",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/flightaware/tclcurl-fa/archive/refs/tags/v7.23.0.tar.gz"
+        "url": "https://github.com/flightaware/tclcurl-fa/archive/refs/tags/v7.23.0.tar.gz",
+        "sha256": "d685f3f42dd0f6e07b95f07ee18feb072210b59343b5f094b9b2fdee9a874a40"
       },
       {
         "cmd": "unpack"

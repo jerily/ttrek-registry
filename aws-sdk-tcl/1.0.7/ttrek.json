@@ -13,9 +13,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "1891ef27c2ac874ea294731a88db9fa23e0f7b59c334f5d3e86654c89020cc05",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/aws-sdk-tcl/archive/refs/tags/v1.0.7.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/aws-sdk-tcl/archive/refs/tags/v1.0.7.tar.gz", "sha256": "fcdcb1f8baee849935cf76a796ad8605fbe20e8998ee95e0cd05b33a863b1610" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

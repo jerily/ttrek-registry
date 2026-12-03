@@ -40,11 +40,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "d499f6261de8933d9abbe79c820b3b498010c4b8b4d67530b9107ae2fcfa951c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/bohagan1/TkTable/releases/download/tktable-2-12-2/Tktable2.12.2.tar.gz"
+        "url": "https://github.com/bohagan1/TkTable/releases/download/tktable-2-12-2/Tktable2.12.2.tar.gz",
+        "sha256": "18643d803f526811b25dc08e9b4d152df479bd67666c210d6a1fa6cd3768dca6"
       },
       {
         "cmd": "unpack"

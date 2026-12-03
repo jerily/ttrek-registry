@@ -19,11 +19,13 @@
     "routing"
   ],
   "url": "https://github.com/jerily/web-core",
+  "recipeChecksum": "9f96df6c2fc0f1f04cf2e534a722276989d6a2a7e2a6608fb79be6983fb57a75",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-core/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/jerily/web-core/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "30175327c34e38bf47b5340752d2c2d5c5111863392a6ebb1bee6b40903d5866"
       },
       {
         "cmd": "unpack"

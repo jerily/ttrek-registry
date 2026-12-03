@@ -14,11 +14,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "a6a2e08d676fc0ee8c156ecc85db801d37c38f25f6585e82f5e4ef3754821910",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tsession/archive/refs/tags/v2.0.2.tar.gz"
+        "url": "https://github.com/jerily/tsession/archive/refs/tags/v2.0.2.tar.gz",
+        "sha256": "477fd1d20abee5feac1ead39891c5a27d7cf31e8b0766cc24084bcfef0b649ab"
       },
       {
         "cmd": "unpack"

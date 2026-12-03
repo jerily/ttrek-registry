@@ -12,9 +12,10 @@
 	},
 	"devDependencies": {
 	},
+	"recipeChecksum": "2dc5c52dac18a52e9a1444e2aa546da2246788463b5dab1338e677778420d927",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/abseil/abseil-cpp/archive/refs/tags/20230802.1.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/abseil/abseil-cpp/archive/refs/tags/20230802.1.tar.gz", "sha256": "987ce98f02eefbaf930d6e38ab16aa05737234d7afbab2d5c4ea7adbe50c28ed" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

@@ -30,11 +30,13 @@
     "static-site"
   ],
   "url": "https://github.com/jerily/example-personal-site",
+  "recipeChecksum": "e55ae533f765ff19ff911d2d6f2abc83629eceef97e37dbe2a7885e27edccb8e",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/example-personal-site/releases/download/v0.2.0/example-personal-site-0.2.0.tar.gz"
+        "url": "https://github.com/jerily/example-personal-site/releases/download/v0.2.0/example-personal-site-0.2.0.tar.gz",
+        "sha256": "8645116936bda0f57cefc55da82d7494f5c5b5b232c4366475693df99b02d455"
       },
       {
         "cmd": "unpack"

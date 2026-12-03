@@ -11,11 +11,13 @@
     "libfreetype": "^2.15.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "4c696dd17281fc343627bd92e2bd5b13ff10d1982785aa2be987ddbb90be2a82",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/15.0.0/harfbuzz-15.0.0.tar.xz"
+        "url": "https://github.com/harfbuzz/harfbuzz/releases/download/15.0.0/harfbuzz-15.0.0.tar.xz",
+        "sha256": "968536e9abd782f07f7954044c0c4020199fcdd39b41d221ec42d2a3be4a44df"
       },
       {
         "cmd": "unpack"

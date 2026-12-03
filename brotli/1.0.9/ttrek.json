@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "a941fef136321732797896cf9d57451041233214b8d721cd2bed057f672da682",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/google/brotli/archive/refs/tags/v1.0.9.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/google/brotli/archive/refs/tags/v1.0.9.tar.gz", "sha256": "f9e8d81d0405ba66d181529af42a3354f838c939095ff99930da6aa9cdf6fe46" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

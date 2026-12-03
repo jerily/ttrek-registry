@@ -41,11 +41,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "9f51efe6b9cd400344cd57341e1e1fdc9c18e9dcf0c68fa50f55e88aa0a8ade5",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/tkimg/tkimg/2.1/tkimg%202.1.2/Img-2.1.2.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/tkimg/tkimg/2.1/tkimg%202.1.2/Img-2.1.2.tar.gz",
+        "sha256": "932d386142e5aaff74add63da283d0547f0515d6155b9a2b69b433f9c353271a"
       },
       {
         "cmd": "unpack"

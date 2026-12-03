@@ -13,11 +13,13 @@
   "languages": ["TCL"],
   "tags": ["tcl", "web", "sessions", "dynamodb", "aws", "persistence"],
   "url": "https://github.com/jerily/tsession-dynamodb",
+  "recipeChecksum": "a521a5c3782e690f81793ebb0ac35aaef35ce7b603b69ed13077b10534db8f7d",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tsession-dynamodb/releases/download/v2.0.0/tsession-dynamodb-2.0.0.tar.gz"
+        "url": "https://github.com/jerily/tsession-dynamodb/releases/download/v2.0.0/tsession-dynamodb-2.0.0.tar.gz",
+        "sha256": "cc6cab52576db5c78d4fe7319688de41d24940cbe425fa1af333066852f03368"
       },
       {
         "cmd": "unpack"

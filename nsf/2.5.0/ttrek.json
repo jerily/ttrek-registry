@@ -11,11 +11,13 @@
     "tcl": "^8.6.18"
   },
   "devDependencies": {},
+  "recipeChecksum": "e5f190d44c6b72d9e8c9603a037317111525a5851a81e0e39cf13192351a0bec",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/next-scripting/2.5.0/nsf2.5.0.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/next-scripting/2.5.0/nsf2.5.0.tar.gz",
+        "sha256": "a5c5f5fdd3e4c1d10e2bf4dc67a6ff2feadbdf7b973d5f82a2c42703251cb04d"
       },
       {
         "cmd": "unpack"

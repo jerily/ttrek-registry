@@ -30,11 +30,13 @@
     "libgd": "^2.3.4-ttrek.1"
   },
   "devDependencies": {},
+  "recipeChecksum": "43f336ccf02ba5c2a670df928b74f131a949c4f289a33ddeb353fed39ced2298",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/flightaware/tcl.gd/archive/refs/tags/v1.4.0.tar.gz"
+        "url": "https://github.com/flightaware/tcl.gd/archive/refs/tags/v1.4.0.tar.gz",
+        "sha256": "9aaf3141783275686a4d1c18ade8898c447d6979eb61bf331905089f02a57648"
       },
       {
         "cmd": "unpack"

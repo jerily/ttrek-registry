@@ -50,11 +50,13 @@
     "tjson": "^1.0.27"
   },
   "devDependencies": {},
+  "recipeChecksum": "0a381682cfca30ab44f651ddb473e499ca104a4a78fb22c9df0be4948f3be6b6",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/openai-sdk-tcl/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/jerily/openai-sdk-tcl/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "085b07da54ad1a4c4c62eaf223fb4073476178f620aadf965c00abae1a0f8156"
       },
       {
         "cmd": "unpack"

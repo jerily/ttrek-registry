@@ -12,11 +12,13 @@
     "libvalkey": "=0.5.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "bdc0e7685a2c94fc9178b640eb5eb8a3b6f3c3e1de7443442394385c759169c2",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/valkey-tcl/archive/refs/tags/v1.0.3.tar.gz"
+        "url": "https://github.com/jerily/valkey-tcl/archive/refs/tags/v1.0.3.tar.gz",
+        "sha256": "2a9b46867482ae38142a2c8577feb6a44a2729305c1f1d9916e5386781bad0bc"
       },
       {
         "cmd": "unpack"

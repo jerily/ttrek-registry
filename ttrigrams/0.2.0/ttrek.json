@@ -15,11 +15,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "bda84cecd4b18915330beb55d10836dcbb48f063b904217727ca8bd220ad5fdc",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/ttrigrams/releases/download/v0.2.0/ttrigrams-0.2.0.tar.gz"
+        "url": "https://github.com/jerily/ttrigrams/releases/download/v0.2.0/ttrigrams-0.2.0.tar.gz",
+        "sha256": "9be2b902dd464c2455348b21342a314567a3923de0b90cc3b34ab757e232bdf1"
       },
       {
         "cmd": "unpack"

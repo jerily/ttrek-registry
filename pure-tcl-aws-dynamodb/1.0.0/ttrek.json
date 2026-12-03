@@ -30,11 +30,13 @@
     "pure-tcl-aws-core": "^1.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "bc81b8af081f65a8e6ff942f26795376a401ce0724c9b67d1959f10374991bdd",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/pure-tcl-aws-dynamodb/archive/refs/tags/v1.0.0.tar.gz"
+        "url": "https://github.com/jerily/pure-tcl-aws-dynamodb/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "7ad13d0e63999fccabd78c25febb23433ea3af2614dd6139c2afbfcb6a57b270"
       },
       {
         "cmd": "unpack"

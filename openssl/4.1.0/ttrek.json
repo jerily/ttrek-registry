@@ -12,6 +12,7 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "572b2ff16f6246dec17154c5ffdb0ad9aec49eea53c8b5b53db5a5329e54e2be",
 	"build": {
 		"default": [
 			{

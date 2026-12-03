@@ -13,11 +13,13 @@
   },
   "dependencies": {},
   "devDependencies": {},
+  "recipeChecksum": "3b2ffbffece5245731325996e6ef7fbe96f57e681633e31c6e04ebb9efa0beaf",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/ua-parser/uap-core/archive/73e7340c3ed8055051607b296bf46ead7aa5f19e.tar.gz"
+        "url": "https://github.com/ua-parser/uap-core/archive/73e7340c3ed8055051607b296bf46ead7aa5f19e.tar.gz",
+        "sha256": "8fb0f0e68f3eadf26000a32e7c33c553175893fdb73aa868c12460f1c27c7be0"
       },
       {
         "cmd": "unpack"

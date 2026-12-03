@@ -11,11 +11,13 @@
     "tdbcmysql": ">=1.1.8",
     "libmysqlclient": "^8.4.13"
   },
+  "recipeChecksum": "20b9f6a19a04232973135b3f606052ee1bd870ed422a4ca41a7525b3181c6952",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tpersist-mysql/archive/refs/tags/v0.1.8.tar.gz"
+        "url": "https://github.com/jerily/tpersist-mysql/archive/refs/tags/v0.1.8.tar.gz",
+        "sha256": "6810c028a940518b7d47808da3fd295625db55f45bba38cc922817bc184b551a"
       },
       {
         "cmd": "unpack"

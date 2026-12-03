@@ -20,11 +20,13 @@
     "tcl": ">=8.6.18,<8.7.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "618d41ac9a0594f3372c9445aa3359bbda8cb07d84b28bb465a0bee5827099f4",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/pdf4tcl/pdf4tcl094.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/pdf4tcl/pdf4tcl094.tar.gz",
+        "sha256": "7a3b386f10c8a6a669e2ed909863636f28f08ea3b68734759116b5a2a0d8b094"
       },
       {
         "cmd": "unpack"

@@ -18,11 +18,13 @@
     "thashlib": "^0.1.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "e5c196006b5532607040aa30f10a0f2ca906fa2f625d06d79dd70ec2cb996dc7",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tcaptcha/archive/refs/tags/v1.0.0.tar.gz"
+        "url": "https://github.com/jerily/tcaptcha/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "a10ab45a443b8886bab7321c85cc1f0f6543f66b214a6397cfd5930863ed6167"
       },
       {
         "cmd": "unpack"

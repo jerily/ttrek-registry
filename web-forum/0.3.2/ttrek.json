@@ -23,11 +23,13 @@
     "community"
   ],
   "url": "https://github.com/jerily/web-forum",
+  "recipeChecksum": "95355279821a1f6eb618a8a7caca04c6b20a0c9067873ef6ca3d9b5ce0b568cf",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-forum/archive/refs/tags/v0.3.2.tar.gz"
+        "url": "https://github.com/jerily/web-forum/archive/refs/tags/v0.3.2.tar.gz",
+        "sha256": "dbb12a9aa84e868e0a71772928b0c1f2a3f8ae555371946ac476651cc2d41b8d"
       },
       {
         "cmd": "unpack"

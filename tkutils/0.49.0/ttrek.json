@@ -412,11 +412,13 @@
     "sqlite3": "^3.45.3"
   },
   "devDependencies": {},
+  "recipeChecksum": "1b38c1f8f469298ad85deb38c1bec588a306cba13fca49336d1d5ab409b8307c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/gregnix/tkutils/archive/6a05777a825443883b9054954ae8f0d2a4a0c366.tar.gz"
+        "url": "https://github.com/gregnix/tkutils/archive/6a05777a825443883b9054954ae8f0d2a4a0c366.tar.gz",
+        "sha256": "ddb225333cc0f950b99c0a44ab6b4e959afa4841b2c26619ccc011d396258602"
       },
       {
         "cmd": "unpack"

@@ -23,11 +23,13 @@
     "tcllib": "^2.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "e904d4fd27f78655365956e776637d473763af44322249918ca0ae483d798164",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://core.tcl-lang.org/tcludp/uv/tcludp1.0.14.tar.gz"
+        "url": "https://core.tcl-lang.org/tcludp/uv/tcludp1.0.14.tar.gz",
+        "sha256": "f6b7f411c586d36d0c1880fe47a815309f9f36554a236c860de8ebfccad730d5"
       },
       {
         "cmd": "unpack"

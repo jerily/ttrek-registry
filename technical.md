@@ -7,6 +7,19 @@ project homepage or source repository (not a release archive). Pin source
 downloads or Git checkouts to a release or commit. Dependency-test fixtures
 link to their directory in this registry.
 
+Every `"cmd": "download"` step pins the bytes served by its URL with a
+lowercase, 64-digit `sha256`. Compute it with `ttrek checksum FILE` and check
+the upstream release digest when available. Named files, additional archives
+and conditional downloads follow the same rule.
+
+Set the top-level `recipeChecksum` to the output of
+`ttrek checksum -recipe PACKAGE/VERSION/ttrek.json`. This is the SHA-256 of
+the lowercase archive digests, each followed by one ASCII LF, including the
+last. Traverse build variant names in ASCII sort order and download steps in
+their declared order. Keep duplicates. Recipes without downloads omit the
+field. Changes confined to patches or build commands leave the aggregate
+unchanged. Run `python3 bin/check-recipe-checksums.py` to validate the catalog.
+
 Add a top-level `license` string using the upstream project's
 [SPDX identifier](https://spdx.org/licenses/), for example `"license": "MIT"`.
 Use SPDX expressions for alternatives or exceptions, such as

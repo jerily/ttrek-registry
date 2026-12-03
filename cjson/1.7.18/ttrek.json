@@ -11,11 +11,13 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "8bcf7d4ebd5acb720006369e304fcd3fab342db18d630ad71849d7d89e96784d",
 	"build": {
 		"default": [
 			{
 				"cmd": "download",
-				"url": "https://github.com/DaveGamble/cJSON/archive/refs/tags/v1.7.18.tar.gz"
+				"url": "https://github.com/DaveGamble/cJSON/archive/refs/tags/v1.7.18.tar.gz",
+				"sha256": "3aa806844a03442c00769b83e99970be70fbef03735ff898f4811dd03b9f5ee5"
 			},
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },

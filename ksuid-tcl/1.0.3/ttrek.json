@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "2cefacfe651740d6ecd7149d5ed7bd1ccd7e9290b49d7f0b63c98c375c9d345b",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/ksuid-tcl/archive/refs/tags/v1.0.3.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/ksuid-tcl/archive/refs/tags/v1.0.3.tar.gz", "sha256": "efdabe69aeb8f4a302e664e98443ec9e3e560e10d01f9976a758e783ebbb3f23" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

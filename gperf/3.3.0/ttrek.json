@@ -9,11 +9,13 @@
   "scripts": {},
   "dependencies": {},
   "devDependencies": {},
+  "recipeChecksum": "69582d4ec61a8808a38d55cb98bdd551140dd50984fcadfa3ce4861e6d8faafc",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://mirrors.kernel.org/gnu/gperf/gperf-3.3.tar.gz"
+        "url": "https://mirrors.kernel.org/gnu/gperf/gperf-3.3.tar.gz",
+        "sha256": "fd87e0aba7e43ae054837afd6cd4db03a3f2693deb3619085e6ed9d8d9604ad8"
       },
       {
         "cmd": "unpack"

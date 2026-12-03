@@ -14,11 +14,13 @@
     "thread": ">=2.8.9"
   },
   "devDependencies": {},
+  "recipeChecksum": "6402db1bc8feaa35cca069d400c7b16444f4dc60ccffda9f174f6591b2d1f800",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/treqmon/archive/refs/tags/v2.0.0.tar.gz"
+        "url": "https://github.com/jerily/treqmon/archive/refs/tags/v2.0.0.tar.gz",
+        "sha256": "4af467c366b61a02c4164a7450904a457f57d894c453d58402359a7fb25d4090"
       },
       {
         "cmd": "unpack"

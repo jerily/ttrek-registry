@@ -16,11 +16,13 @@
   "description": "Editable Markdown blog for Tcl with SQLite persistence.",
   "tags": ["tcl", "web", "blog", "markdown", "sqlite"],
   "url": "https://github.com/jerily/web-blog",
+  "recipeChecksum": "487d31ffb11e9cd9fdb0481a009613af748f8fbc27a65e6d63142bac5b1c96f5",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-blog/releases/download/v0.1.3/web-blog-0.1.3.tar.gz"
+        "url": "https://github.com/jerily/web-blog/releases/download/v0.1.3/web-blog-0.1.3.tar.gz",
+        "sha256": "ce1ff1007370f90368425760335f86815f9c5258614c991e48dc6901fa282bdd"
       },
       {
         "cmd": "unpack"

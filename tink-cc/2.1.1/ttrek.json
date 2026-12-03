@@ -15,9 +15,10 @@
 	},
 	"devDependencies": {
 	},
+	"recipeChecksum": "f42410182e4ffe50117fdb83530d28cdd8e61e1c632c204621c402ebf5df4587",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/tink-crypto/tink-cc/archive/refs/tags/v2.1.1.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/tink-crypto/tink-cc/archive/refs/tags/v2.1.1.tar.gz", "sha256": "27b214cf10636fca97838f4b86e1549fcf3ac8701067e45b14d1919f870fb3bb" },
 			{ "cmd": "unpack" },
 			{ "cmd": "patch", "p_num": "1", "filename": "fix-configure.diff" },
 			{ "cmd": "cd" },

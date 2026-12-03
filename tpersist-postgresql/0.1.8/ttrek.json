@@ -11,11 +11,13 @@
     "tdbcpostgres": ">=1.1.8",
     "libpq": "^16.15.0"
   },
+  "recipeChecksum": "ffea83aa509698dbd988e8ad76ff304d0f5f43f13016dcc5ef7fe79d96d5828a",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tpersist-postgresql/archive/refs/tags/v0.1.8.tar.gz"
+        "url": "https://github.com/jerily/tpersist-postgresql/archive/refs/tags/v0.1.8.tar.gz",
+        "sha256": "db6b2a554f0e9e583f1761a66aad129d7cb66c463f0b3ca8bd311743a1ab73cc"
       },
       {
         "cmd": "unpack"

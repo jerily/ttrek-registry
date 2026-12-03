@@ -16,11 +16,13 @@
     "cjson": "^1.7.19"
   },
   "devDependencies": {},
+  "recipeChecksum": "6c1de779bc76a7468bc534f6ecd7c13251e457cb25713777712335334521838c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/topenapi/releases/download/v0.2.0/topenapi-0.2.0.tar.gz"
+        "url": "https://github.com/jerily/topenapi/releases/download/v0.2.0/topenapi-0.2.0.tar.gz",
+        "sha256": "d592aa23b9e7aa95e1eab0f91e94d29b83e0d684d48e5e5e48e9253a761e4c80"
       },
       {
         "cmd": "unpack"

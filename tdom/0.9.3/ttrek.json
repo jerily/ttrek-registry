@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "5745d898ba3970eb33f38e98b46868e7e1e78bffe1909e8fbc3758f78e54c150",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "http://tdom.org/downloads/tdom-0.9.3-src.tar.gz" },
+			{ "cmd": "download", "url": "http://tdom.org/downloads/tdom-0.9.3-src.tar.gz", "sha256": "b46bcb6750283bcf41bd6f220cf06e7074752dc8b9a87a192bd81e53caad53f9" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd", "dirname": "$SOURCE_DIR/unix" },
 			{

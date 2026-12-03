@@ -11,11 +11,13 @@
     "openssl": "^3.0.13"
   },
   "devDependencies": {},
+  "recipeChecksum": "660977c947e0f44c52ae1a2384ad8e59bb8f592e30c3b42bb5475795ec41a4dd",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/valkey-io/libvalkey/archive/refs/tags/0.5.0.tar.gz"
+        "url": "https://github.com/valkey-io/libvalkey/archive/refs/tags/0.5.0.tar.gz",
+        "sha256": "f70d254f751b98b5539f32bcf696e8cc8888b8d62f853d2cac7b532b3b5acdc7"
       },
       {
         "cmd": "unpack"

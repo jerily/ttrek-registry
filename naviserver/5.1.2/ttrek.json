@@ -15,11 +15,13 @@
     "zlib": "^1.3.2"
   },
   "devDependencies": {},
+  "recipeChecksum": "4274fe386be6612a5a7f37edfabc097a8a7f1bc6424f97714bc75a96cbf21034",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.2/naviserver-5.1.2.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.2/naviserver-5.1.2.tar.gz",
+        "sha256": "d4a6c740baf67b1ece0371dde9304ccffa2103f65ab54058a1998edb2bfbbec2"
       },
       { "cmd": "unpack" },
       { "cmd": "cd", "dirname": "$SOURCE_DIR" },

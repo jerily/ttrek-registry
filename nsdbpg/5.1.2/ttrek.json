@@ -12,11 +12,13 @@
     "libpq": "^16.15.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "28ad6a9853cca852c678f1c5044d64fd8c99e488cb22882ef4863e261f4705fd",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.2/naviserver-5.1.2-modules.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.2/naviserver-5.1.2-modules.tar.gz",
+        "sha256": "ce1ea5f348057d417dd78a7b8b9e598d866b6de262bb344cc6ec2beca3f63176"
       },
       { "cmd": "unpack" },
       { "cmd": "cd", "dirname": "$SOURCE_DIR/nsdbpg" },

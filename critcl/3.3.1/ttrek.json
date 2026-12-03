@@ -23,11 +23,13 @@
     "tcllib": "^2.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "8eb73ead295d52660bdb6547750b84bf7e404af512236ace807a4c9609b795f1",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/andreas-kupries/critcl/archive/refs/tags/3.3.1.tar.gz"
+        "url": "https://github.com/andreas-kupries/critcl/archive/refs/tags/3.3.1.tar.gz",
+        "sha256": "d970a06ae1cdee7854ca1bc571e8b5fe7189788dc5a806bce67e24bbadbe7ae2"
       },
       {
         "cmd": "unpack"

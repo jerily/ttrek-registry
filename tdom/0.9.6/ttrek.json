@@ -11,11 +11,13 @@
     "tcl": ">=8.6.18,<10.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "37ace1d066c514153d31e00cdd5e20d266684961fdf3bb2a90dd52708abfe92d",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://tdom.org/downloads/tdom-0.9.6-src.tar.gz"
+        "url": "https://tdom.org/downloads/tdom-0.9.6-src.tar.gz",
+        "sha256": "6d24734aef46d1dc16f3476685414794d6a4e65f48079e1029374477104e8319"
       },
       {
         "cmd": "unpack"

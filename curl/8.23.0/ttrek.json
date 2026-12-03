@@ -12,11 +12,13 @@
     "zlib": "^1.3.2"
   },
   "devDependencies": {},
+  "recipeChecksum": "ac05dd8b645f6870bb8c72394d27fc89b3cd13f1747ecacbff3d94b7401fad7c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://curl.se/download/curl-8.23.0.tar.gz"
+        "url": "https://curl.se/download/curl-8.23.0.tar.gz",
+        "sha256": "e3de77cfa6367083c776a26647fc9f633b538c06c3baa73d931a252ac8f72b49"
       },
       {
         "cmd": "unpack"

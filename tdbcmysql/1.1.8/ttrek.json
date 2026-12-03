@@ -14,9 +14,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "88d15377403208032d13cf1751792665253bebfc28c5e3e8d200175a590b4084",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcmysql1.1.8.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcmysql1.1.8.tar.gz", "sha256": "41a27738ba166128e16cf4d2a1af51b3dc63eb4bcd01526835e0e2ddd935e222" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

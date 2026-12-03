@@ -39,11 +39,13 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "122388177a44a72dfe6131cf9ea332ad840a55b737ba3d2d2f698ea17e2bd2f5",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/olebole/tkhtml3/archive/e6bf0ab04a8cf967452283be23533154c1982978.tar.gz"
+        "url": "https://github.com/olebole/tkhtml3/archive/e6bf0ab04a8cf967452283be23533154c1982978.tar.gz",
+        "sha256": "31fea50d99276f70373014c047e8574eb080626f37220600f16e3dfb81f38d79"
       },
       {
         "cmd": "unpack"

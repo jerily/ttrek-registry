@@ -12,9 +12,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "377d2c440469c8757b34a1814d860a6a258937002deb634fdd8086bfdb2603bf",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/jerily/bcrypt-tcl/archive/refs/tags/v2.0.0.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/jerily/bcrypt-tcl/archive/refs/tags/v2.0.0.tar.gz", "sha256": "fda3ca1c1e30c46c46789cacf282bbe574d7c2963ccbfe6f17a4ca7462b27f80" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{ "cmd": "cmake_config",

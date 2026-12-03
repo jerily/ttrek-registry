@@ -14,11 +14,13 @@
   "languages": ["TCL"],
   "tags": ["tcl", "web", "sessions", "postgresql", "sql", "persistence"],
   "url": "https://github.com/jerily/tsession-postgres",
+  "recipeChecksum": "3e22a6b12023ace107e3cb4c32b09f0ff8597dd6be627ddd9049e478bfadbeee",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tsession-postgres/releases/download/v1.0.2/tsession-postgres-1.0.2.tar.gz"
+        "url": "https://github.com/jerily/tsession-postgres/releases/download/v1.0.2/tsession-postgres-1.0.2.tar.gz",
+        "sha256": "6c686ce879133caf3b3a3045fa759c51d814474dbb3152b49cdfe2f253db3c80"
       },
       {
         "cmd": "unpack"

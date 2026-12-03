@@ -20,9 +20,10 @@
     }
   },
   "devDependencies": {},
+  "recipeChecksum": "9455d28622006d71b20124be1ab02595a37123ecec7cb0f517bd1b93b456318e",
   "build": {
     "default": [
-      {"cmd": "download", "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.tar.gz"},
+      {"cmd": "download", "url": "https://cdn.mysql.com/Downloads/MySQL-8.4/mysql-8.4.13.tar.gz", "sha256": "f6ddc7f7fb6462bab8b533b13c06af3fff57fa9ca12259b81ab13cd9930b9d58"},
       {"cmd": "unpack"},
       {"cmd": "cd"},
       {

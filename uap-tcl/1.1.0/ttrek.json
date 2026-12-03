@@ -15,11 +15,13 @@
     "uap-core": "2026.8.24"
   },
   "devDependencies": {},
+  "recipeChecksum": "87784c90512b7d45ea6fdd958488c7b77bc0773186fbaeb3c1f12f481420ab39",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/uap-tcl/archive/refs/tags/v1.1.0.tar.gz"
+        "url": "https://github.com/jerily/uap-tcl/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "8449cc2ea43b2a75ad06e72263385bbd9f7724a86db7f7c1264a9f01f053f11e"
       },
       {
         "cmd": "unpack"

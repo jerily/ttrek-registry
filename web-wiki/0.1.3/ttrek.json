@@ -16,11 +16,13 @@
   "description": "Editable Markdown wiki for Tcl with SQLite persistence.",
   "tags": ["tcl", "web", "wiki", "markdown", "sqlite"],
   "url": "https://github.com/jerily/web-wiki",
+  "recipeChecksum": "a6b2089d0c2122d9b2d0f97eed12b476405cce562c29cf7d44df1022e04eeac5",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-wiki/releases/download/v0.1.3/web-wiki-0.1.3.tar.gz"
+        "url": "https://github.com/jerily/web-wiki/releases/download/v0.1.3/web-wiki-0.1.3.tar.gz",
+        "sha256": "37ba2fcbb4f12e02348557fc0b9c452a2b43473b961d24fadb6f269053f7f38d"
       },
       {
         "cmd": "unpack"

@@ -23,11 +23,13 @@
     "tcl": ">=9.1.0,<10.0.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "98db28f62fdac00052f5f9b33b1d07bb90e86cbfcb4131c5abce2f47f6b7b462",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tconfig/archive/refs/tags/v1.0.2.tar.gz"
+        "url": "https://github.com/jerily/tconfig/archive/refs/tags/v1.0.2.tar.gz",
+        "sha256": "adf4837b141e26e9a0a51c93c82af5f98608ca273fa51f2e3696111ef96c194d"
       },
       {
         "cmd": "unpack"

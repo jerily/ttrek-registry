@@ -12,11 +12,13 @@
     "tdbcsqlite3": ">=1.1.8"
   },
   "devDependencies": {},
+  "recipeChecksum": "c6a09dc2b12fce9deb089417afde9daa7d67fe7893c0b2948fa6caace1a1a58c",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tpersist/archive/refs/tags/v0.1.3.tar.gz"
+        "url": "https://github.com/jerily/tpersist/archive/refs/tags/v0.1.3.tar.gz",
+        "sha256": "c5767ab30399d0ce091a6cca4d02ae54347cc7773944e1a0c375107314df4830"
       },
       {
         "cmd": "unpack"

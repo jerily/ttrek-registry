@@ -26,11 +26,13 @@
     "tpathexp": "^1.2.0"
   },
   "devDependencies": {},
+  "recipeChecksum": "10c0b0a07119bcd5fd71760d900a272de04117a2204df4be425221170d30eff7",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/treqmon/archive/refs/tags/v2.3.1.tar.gz"
+        "url": "https://github.com/jerily/treqmon/archive/refs/tags/v2.3.1.tar.gz",
+        "sha256": "eaa011475a6d18bfc2a18be0fa5b02474080af15e9484af6cb40f47aef59a890"
       },
       {
         "cmd": "unpack"

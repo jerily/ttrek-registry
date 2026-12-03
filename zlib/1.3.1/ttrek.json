@@ -11,9 +11,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "9ca602d3cd45da06f569dd35eccb6613597187afd2e099e81e6065eb7922de4b",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz" },
+			{ "cmd": "download", "url": "https://github.com/madler/zlib/releases/download/v1.3.1/zlib-1.3.1.tar.gz", "sha256": "9a93b2b7dfdac77ceba5a558a580e74667dd6fede4585b91eefb60f03b72df23" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{"cmd": "configure", "options": [{"name": "static", "if": "+static"}]},

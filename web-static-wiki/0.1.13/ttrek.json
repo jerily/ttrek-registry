@@ -26,11 +26,13 @@
     "static-site"
   ],
   "url": "https://github.com/jerily/web-static-wiki",
+  "recipeChecksum": "363f86f8848dfbd3d66f3583925fe476dfdf9e128ee1946cbb8723581ef96bdc",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-static-wiki/archive/refs/tags/v0.1.13.tar.gz"
+        "url": "https://github.com/jerily/web-static-wiki/archive/refs/tags/v0.1.13.tar.gz",
+        "sha256": "3dbe1bf4378bef41a5f194f1b1a2206991b28a874b44bb827424ebc4c4fc533a"
       },
       {
         "cmd": "unpack"

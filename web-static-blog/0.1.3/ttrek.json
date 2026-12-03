@@ -17,11 +17,13 @@
   "description": "Read-only Markdown blog with directory or SQL storage and explicit synchronization.",
   "tags": ["tcl", "web", "blog", "markdown", "static-site"],
   "url": "https://github.com/jerily/web-static-blog",
+  "recipeChecksum": "0afb8e87aa74c289209cbe0e3419fcf4a51071921d098b587f1827539a6063bf",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-static-blog/archive/refs/tags/v0.1.3.tar.gz"
+        "url": "https://github.com/jerily/web-static-blog/archive/refs/tags/v0.1.3.tar.gz",
+        "sha256": "694b01303c55bf764ab221c8ecd2be2d300a238c483b41aaa212871f5d4481ea"
       },
       {
         "cmd": "unpack"

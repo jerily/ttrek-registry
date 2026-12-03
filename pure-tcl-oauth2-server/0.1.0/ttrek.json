@@ -18,11 +18,13 @@
     "openid-connect",
     "authentication"
   ],
+  "recipeChecksum": "0e416c6d69d3570320db1d69ac3f87111c341b7c3b52c60ed7933136ad7e8b04",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/pure-tcl-oauth2-server/archive/refs/tags/v0.1.0.tar.gz"
+        "url": "https://github.com/jerily/pure-tcl-oauth2-server/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "42b5dda5617de10f200e907d976a49c2f6112c9ea4aee4e9223f3b18b96eed40"
       },
       {
         "cmd": "unpack"

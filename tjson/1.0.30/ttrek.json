@@ -25,11 +25,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "37bca64ddfa1ece1f21f8da03b31a471d1b70c9b74651b47d18b96ce1059a1f0",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tjson/archive/refs/tags/v1.0.30.tar.gz"
+        "url": "https://github.com/jerily/tjson/archive/refs/tags/v1.0.30.tar.gz",
+        "sha256": "4573bc288011bde5f440b3ad4109e5eb54d41ede31923a7d4342046aa6f1a10c"
       },
       {
         "cmd": "unpack"

@@ -15,9 +15,10 @@
 	},
 	"devDependencies":	{
 	},
+	"recipeChecksum": "15b53eedacf1301cb99f3bf670cc14c6ef7000f8c52614078c0be99bc0ee7286",
 	"build": {
 		"default": [
-			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcsqlite3-1.1.8.tar.gz" },
+			{ "cmd": "download", "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.0b3/tdbcsqlite3-1.1.8.tar.gz", "sha256": "797f1fc1d9b4884408d314a79dc5558add2395cb5d9dda0fba87ac49f52e4c5e" },
 			{ "cmd": "unpack" },
 			{ "cmd": "cd" },
 			{

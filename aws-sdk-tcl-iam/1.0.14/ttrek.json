@@ -11,11 +11,13 @@
     "aws-sdk-cpp-iam": "1.11.924"
   },
   "devDependencies": {},
+  "recipeChecksum": "6fce6c2dd80ae3e25c504851a6cd790097ef331775f99cc2e1e359ff8935e61d",
   "build": {
     "default": [
       {
         "cmd": "download",
         "url": "https://github.com/jerily/aws-sdk-tcl/archive/refs/tags/v1.0.14.tar.gz",
+        "sha256": "761731b02a1f7c5844bc5d05aa66a3067692072339b82248a3f77f19d4c44cde",
         "filename": "aws-sdk-tcl-1.0.14.tar.gz"
       },
       {

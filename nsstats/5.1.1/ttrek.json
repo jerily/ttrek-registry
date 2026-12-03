@@ -11,11 +11,13 @@
     "naviserver": "=5.1.1"
   },
   "devDependencies": {},
+  "recipeChecksum": "a59528954d0c550536619b1b18c0994573aecdaac24c26320a478d85c1991871",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.1/naviserver-5.1.1-modules.tar.gz"
+        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.1/naviserver-5.1.1-modules.tar.gz",
+        "sha256": "5dfcbb1399ff437f6e980b9ecb80fb4c44c7bc9b92b13b8acfc4d44ceb763db4"
       },
       { "cmd": "unpack" },
       { "cmd": "patch", "filename": "install-directory.diff", "p_num": "1" },

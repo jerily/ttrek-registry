@@ -34,11 +34,13 @@
     "mfa"
   ],
   "url": "https://github.com/jerily/web-user",
+  "recipeChecksum": "f119e235e231822d7d0c09cadd986ca6d1046c94cbf957249b33d46941eeb7dd",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/web-user/releases/download/v0.4.0/web-user-0.4.0.tar.gz"
+        "url": "https://github.com/jerily/web-user/releases/download/v0.4.0/web-user-0.4.0.tar.gz",
+        "sha256": "63e926b54daa541c28331bbbce55f89b98b56e5ae95a0fb40b7498f07d9d2d39"
       },
       {
         "cmd": "unpack"

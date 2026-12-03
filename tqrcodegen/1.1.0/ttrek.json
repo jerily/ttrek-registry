@@ -14,11 +14,13 @@
     "tcl": ">=8.6.14"
   },
   "devDependencies": {},
+  "recipeChecksum": "265b8e6310e8ba2240bab0ae4810fa87935bbdb8ef9738f7129df1ebf0de56f8",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tqrcodegen/archive/refs/tags/v1.1.0.tar.gz"
+        "url": "https://github.com/jerily/tqrcodegen/archive/refs/tags/v1.1.0.tar.gz",
+        "sha256": "93de3afdb779a73b7bd1be78851967437a8ce7ccb77a930cfa7ed760cf569ff7"
       },
       {
         "cmd": "unpack"

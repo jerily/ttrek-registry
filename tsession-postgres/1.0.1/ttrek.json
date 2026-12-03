@@ -13,11 +13,13 @@
   "description": "PostgreSQL session persistence for tsession, with tenant isolation and shared transactions.",
   "tags": ["tcl", "web", "sessions", "postgresql", "sql", "persistence"],
   "url": "https://github.com/jerily/tsession-postgres",
+  "recipeChecksum": "929dc0d45ea69ce01dd08fb3b88dc851009b125ec7996d65c376bec7567199b1",
   "build": {
     "default": [
       {
         "cmd": "download",
-        "url": "https://github.com/jerily/tsession-postgres/releases/download/v1.0.1/tsession-postgres-1.0.1.tar.gz"
+        "url": "https://github.com/jerily/tsession-postgres/releases/download/v1.0.1/tsession-postgres-1.0.1.tar.gz",
+        "sha256": "2c31877357127bcc8a9cbe223aab5ed034fb202015c01a782fe580a402fc1f44"
       },
       {
         "cmd": "unpack"
