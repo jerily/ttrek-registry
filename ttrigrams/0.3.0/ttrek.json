@@ -1,0 +1,65 @@
+{
+  "name": "ttrigrams",
+  "license": "MIT",
+  "description": "Trigram substring search with typo suggestions for C and Tcl.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "c", "search", "trigrams", "fuzzy-search"],
+  "url": "https://github.com/jerily/ttrigrams",
+  "version": "0.3.0",
+  "scripts": {
+    "demo": {
+      "file": "demo.sh"
+    }
+  },
+  "dependencies": {
+    "tcl": ">=8.6.14"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "34a03f4a4d7a5ad0253b1544ce1bfb8b63efa9db0b7e25a1da44a5964155fb6b",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/ttrigrams/releases/download/v0.3.0/ttrigrams-0.3.0.tar.gz",
+        "sha256": "a099b852d9222fee4aecca4eb71e9b84f09ae5e23dadb0223cb431f3d377626c"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "CMAKE_INSTALL_LIBDIR",
+            "value": "lib"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          },
+          {
+            "name": "BUILD_SHARED_LIBS",
+            "value": "OFF",
+            "if": "+static"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make",
+        "config": "Release",
+        "parallel": true
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}
