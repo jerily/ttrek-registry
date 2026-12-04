@@ -1,0 +1,65 @@
+{
+  "name": "ttrie",
+  "license": "MIT",
+  "description": "String trie with optional key counts, exact lookup, and edit-distance search for C and Tcl.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "c", "search", "trie", "fuzzy-search"],
+  "url": "https://github.com/jerily/ttrie",
+  "version": "0.3.0",
+  "scripts": {
+    "demo": {
+      "file": "demo.sh"
+    }
+  },
+  "dependencies": {
+    "tcl": ">=8.6.14"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "eac616500ee76d51f268cf4b68d86119df0dc6d1f256d370e9ffb22869966fea",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/ttrie/releases/download/v0.3.0/ttrie-0.3.0.tar.gz",
+        "sha256": "e1aa868653e8c4cc32b026b8880edbd491f463c48f3300394cfc812ebec01f94"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "CMAKE_INSTALL_LIBDIR",
+            "value": "lib"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          },
+          {
+            "name": "BUILD_SHARED_LIBS",
+            "value": "OFF",
+            "if": "+static"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make",
+        "config": "Release",
+        "parallel": true
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}
