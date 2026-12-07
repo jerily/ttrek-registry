@@ -1,0 +1,115 @@
+{
+  "name": "tcl",
+  "license": "TCL",
+  "description": "Tcl scripting language interpreter and development libraries.",
+  "languages": [
+    "C",
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "language",
+    "interpreter",
+    "runtime"
+  ],
+  "url": "https://github.com/tcltk/tcl",
+  "version": "9.0.5",
+  "scripts": {},
+  "dependencies": {
+    "zlib": "^1.3.1"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "f7d70e747ff39b445d1b4ce642173cbd2f7092fb66fab7a945108fc8561b0d1d",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/tcltk/tcl/archive/refs/tags/core-9-0-5.tar.gz",
+        "sha256": "5fd514b459514c35536a0fa7c20513879b2cafb832c459d1600147a4b620d638"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "env_variable",
+        "if": "+debug",
+        "name": "CFLAGS",
+        "value": "-DPURIFY"
+      },
+      {
+        "cmd": "env_variable",
+        "if": "+sanitize",
+        "name": "CFLAGS",
+        "value": "-fsanitize=address"
+      },
+      {
+        "cmd": "env_variable",
+        "if": "+sanitize",
+        "name": "LDFLAGS",
+        "value": "-fsanitize=address"
+      },
+      {
+        "cmd": "env_variable",
+        "if": "+sanitize",
+        "name": "CFLAGS",
+        "value": "-fsanitize=undefined"
+      },
+      {
+        "cmd": "env_variable",
+        "if": "+sanitize",
+        "name": "LDFLAGS",
+        "value": "-fsanitize=undefined"
+      },
+      {
+        "cmd": "configure",
+        "path": "$SOURCE_DIR/unix/configure",
+        "options": [
+          {
+            "name": "enable-symbols",
+            "value": "all",
+            "if": "+debug"
+          },
+          {
+            "name": "disable-shared",
+            "if": "+static"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      },
+      {
+        "cmd": "make_install",
+        "target": "install-private-headers",
+        "options": [
+          {
+            "name": "PRIVATE_INCLUDE_DIR",
+            "value": "$INSTALL_DIR/include"
+          }
+        ]
+      },
+      {
+        "cmd": "make_install",
+        "target": "install-libraries",
+        "if": "+static"
+      },
+      {
+        "cmd": "make_install",
+        "target": "install-msgs",
+        "if": "+static"
+      },
+      {
+        "cmd": "make_install",
+        "target": "install-tzdata",
+        "if": "+static"
+      }
+    ]
+  }
+}

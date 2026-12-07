@@ -1,0 +1,89 @@
+{
+  "name": "tk",
+  "license": "TCL",
+  "description": "Cross-platform graphical user interface toolkit for Tcl.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "tk", "gui", "widgets"],
+  "url": "https://github.com/tcltk/tk",
+  "version": "9.0.5",
+  "scripts": {
+    "demo-widgets": {
+      "file": "demo-widgets.sh"
+    }
+  },
+  "dependencies": {
+    "tcl": ">=9.0.5,<9.1.0",
+    "libxft": "^2.3.9"
+  },
+  "externalDependencies": {
+    "xquartz": {
+      "platforms": [
+        "darwin"
+      ],
+      "check": {
+        "files": [
+          "/opt/X11/include/X11/Xlib.h",
+          "/opt/X11/lib/libX11.dylib"
+        ]
+      },
+      "installHint": "brew install --cask xquartz",
+      "url": "https://www.xquartz.org/"
+    }
+  },
+  "devDependencies": {},
+  "recipeChecksum": "573cbcd70379a34d297f54f37132fbfa2f8a02549985b354587a0a62228642b4",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/tcltk/tk/archive/refs/tags/core-9-0-5.tar.gz",
+        "sha256": "983a1898e2ca285c5317b483bcb493cc6d9d1421a607c5cd7dde2b8b146d7f49"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "patch",
+        "filename": "xft-static.diff",
+        "p_num": "1"
+      },
+      {
+        "cmd": "patch",
+        "filename": "darwin-x11.diff",
+        "p_num": "1"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "env_variable",
+        "name": "LDFLAGS",
+        "value": "-Wl,-rpath,$INSTALL_DIR/lib"
+      },
+      {
+        "cmd": "configure",
+        "path": "$SOURCE_DIR/unix/configure",
+        "options": [
+          {
+            "name": "with-tcl",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "enable-xft"
+          },
+          {
+            "name": "disable-shared",
+            "if": "+static"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}
