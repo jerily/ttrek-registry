@@ -1,0 +1,54 @@
+{
+  "name": "tratelimit",
+  "license": "MIT",
+  "description": "Request rate limiting middleware for Tcl web applications.",
+  "languages": [
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "http",
+    "web",
+    "middleware",
+    "rate-limiting"
+  ],
+  "url": "https://github.com/jerily/tratelimit",
+  "version": "1.2.1",
+  "scripts": {
+    "demo": {
+      "file": "demo.sh"
+    }
+  },
+  "dependencies": {
+    "valkey-tcl": ">=1.0.1",
+    "twebserver": ">=1.47.58",
+    "tpathexp": "^1.2.0"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "78533e16bca372dc3041cc2fb7e704d31da035bf782f9ae4424e485604867822",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/tratelimit/archive/refs/tags/v1.2.1.tar.gz",
+        "sha256": "c4cb82fa6fba7e880bcb8634171b9e733facaed7020c1a4cadf968e017cb52d3"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}
