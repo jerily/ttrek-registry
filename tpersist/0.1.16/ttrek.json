@@ -1,0 +1,71 @@
+{
+  "name": "tpersist",
+  "license": "MIT AND Unicode-3.0",
+  "description": "SQL queries, full-text search, versioned schemas, and JSONL backups through TDBC for Tcl.",
+  "languages": [
+    "C",
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "tdbc",
+    "sql",
+    "database",
+    "persistence",
+    "json"
+  ],
+  "url": "https://github.com/jerily/tpersist",
+  "version": "0.1.16",
+  "scripts": {},
+  "dependencies": {
+    "tcl": ">=8.6.14",
+    "tjson": "^1.0.30"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "326de0bdc4c8f641cd9df7c0ba25400e3c5cd9dbf08dfd7bbdddd54d30f428f4",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/tpersist/archive/refs/tags/v0.1.16.tar.gz",
+        "sha256": "525844ef7ba4c1da5d1db0c083f5e70ef04517f742a8fc6b0055036e0ed37e72"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "TCL_LIBRARY_DIR",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          },
+          {
+            "name": "BUILD_SHARED_LIBS",
+            "value": "ON"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make",
+        "config": "Release",
+        "parallel": true
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}
