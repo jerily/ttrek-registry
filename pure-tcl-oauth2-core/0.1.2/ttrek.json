@@ -1,0 +1,52 @@
+{
+  "name": "pure-tcl-oauth2-core",
+  "version": "0.1.2",
+  "license": "MIT",
+  "dependencies": {
+    "tcl": ">=9.1.0,<10.0.0",
+    "tjson": "^1.0.30",
+    "thashlib": "^0.1.1",
+    "tink-tcl": "^20240704.0.3"
+  },
+  "devDependencies": {},
+  "description": "Shared OAuth2 and OpenID Connect primitives for Tcl using tjson and Tink.",
+  "url": "https://github.com/jerily/pure-tcl-oauth2-core",
+  "languages": [
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "oauth2",
+    "openid-connect",
+    "authentication"
+  ],
+  "recipeChecksum": "81d5f13dc66d3482d36a09258964f2f33c07cb84a77ed98b3e47681d7b6ad697",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/pure-tcl-oauth2-core/archive/refs/tags/v0.1.2.tar.gz",
+        "sha256": "b91f4f4fe7a3329aa801fc2e9da00a6c9031fcbf8c2b40749653ae9787e397d7"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}

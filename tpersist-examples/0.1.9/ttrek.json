@@ -1,0 +1,40 @@
+{
+  "name": "tpersist-examples",
+  "license": "MIT",
+  "description": "Runnable SQLite and query-building examples for tpersist.",
+  "languages": [
+    "TCL"
+  ],
+  "url": "https://github.com/jerily/tpersist-examples",
+  "version": "0.1.9",
+  "dependencies": {
+    "tpersist": "^0.1.17",
+    "tpersist-sqlite": "^0.1.8"
+  },
+  "recipeChecksum": "5f6a0189c865bf841b77a24d553f7f83da5d57c8c952987216ef546fe9f63c87",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/tpersist-examples/archive/refs/tags/v0.1.9.tar.gz",
+        "sha256": "7048d22518cd890ac5603f30dfd93dfe8ed6b55eb8ca15f4cd32828fbd02ce97"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}
