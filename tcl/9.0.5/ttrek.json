@@ -64,6 +64,18 @@
         "value": "-fsanitize=undefined"
       },
       {
+        "cmd": "env_variable",
+        "name": "CPPFLAGS",
+        "op": "prepend",
+        "value": "-I$INSTALL_DIR/include"
+      },
+      {
+        "cmd": "env_variable",
+        "name": "LDFLAGS",
+        "op": "prepend",
+        "value": "-L$INSTALL_DIR/lib"
+      },
+      {
         "cmd": "configure",
         "path": "$SOURCE_DIR/unix/configure",
         "options": [
