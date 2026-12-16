@@ -1,0 +1,71 @@
+{
+  "name": "trequests",
+  "version": "1.4.0",
+  "license": "MIT",
+  "description": "HTTP, HTTPS and WebSocket client for Tcl using libcurl, with asynchronous streaming.",
+  "url": "https://github.com/jerily/trequests",
+  "tags": [
+    "tcl",
+    "http",
+    "https",
+    "client",
+    "streaming",
+    "websocket"
+  ],
+  "scripts": {},
+  "dependencies": {
+    "curl": "^8.23.0",
+    "openssl": "^3.5.9",
+    "tcl": ">=8.6.14"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "0d9ddda958db94619431150eb53db90794159677ae28a4513fd03af01ea00646",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/trequests/archive/refs/tags/v1.4.0.tar.gz",
+        "sha256": "f2f93ca7a6d52a5b9bc385c376769e76c30c2651deb0ac8424b5224c17d4cd71"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "TCL_LIBRARY_DIR",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          },
+          {
+            "name": "BUILD_SHARED_LIBS",
+            "value": "OFF",
+            "if": "+static"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  },
+  "languages": [
+    "C",
+    "TCL"
+  ]
+}
