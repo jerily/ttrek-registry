@@ -1,7 +1,7 @@
 # Tk examples
 
 Tk adds desktop windows and widgets to Tcl. These recipes provide
-[Tk 8.6.18 and 9.1.0](https://www.tcl-lang.org/software/tcltk/download.html),
+[Tk 8.6.19 and 9.1.0](https://www.tcl-lang.org/software/tcltk/download.html),
 each with the matching Tcl release line.
 
 Building Tk 9.1 requires C/C++ compilers, make, CMake, pkg-config, Python 3,
@@ -45,7 +45,7 @@ ttrek install tk -y
 To rebuild an existing Tk 9.1 installation with smooth fonts, run
 `ttrek sync` followed by `ttrek install tk -force -y` in its project directory.
 
-For Tk 8.6, run `ttrek install tk@8.6.18 -y` instead and use `wish8.6` below.
+For Tk 8.6, run `ttrek install tk@8.6.19 -y` instead and use `wish8.6` below.
 Use separate project directories to try both release lines.
 
 ## Run the examples
