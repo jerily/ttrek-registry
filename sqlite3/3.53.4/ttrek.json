@@ -1,0 +1,46 @@
+{
+  "name": "sqlite3",
+  "license": "blessing",
+  "description": "Embedded SQL database engine with Tcl bindings.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "sqlite", "sql", "database", "embedded"],
+  "url": "https://www.sqlite.org/",
+  "version": "3.53.4",
+  "scripts": {},
+  "dependencies": {
+    "tcl": "=9.1.0"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "4517af609690817e70ab619372bf54392b30dba799b3460782754d7830128bc7",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.1.0/sqlite3.53.4.tar.gz/download",
+        "sha256": "d4d4ca6a49bbd3cdedc9114375d0f7f3a673712835ef5f5caa484aca1aaab36e"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "configure",
+        "options": [
+          {
+            "name": "with-tcl",
+            "value": "$INSTALL_DIR/lib"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}

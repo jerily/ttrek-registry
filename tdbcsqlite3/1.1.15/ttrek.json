@@ -1,0 +1,52 @@
+{
+  "name": "tdbcsqlite3",
+  "license": "TCL",
+  "description": "SQLite database driver for Tcl Database Connectivity.",
+  "languages": ["TCL"],
+  "tags": ["tcl", "tdbc", "sqlite", "sql", "database"],
+  "url": "https://github.com/tcltk/tdbcsqlite3",
+  "version": "1.1.15",
+  "scripts": {},
+  "dependencies": {
+    "tcl": "=9.1.0",
+    "tdbc": "=1.1.15",
+    "sqlite3": "=3.53.4"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "74868efc73120a92dec3eaa1658214235dca6a0267a2139bb499ea83a2b349e1",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.1.0/tdbcsqlite3-1.1.15.tar.gz/download",
+        "sha256": "e07316ed720bb7a17a4e7249a69b77b0d97a15ff45d48dfcb483c6093c93fbe4"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "configure",
+        "options": [
+          {
+            "name": "with-tcl",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "with-tdbc",
+            "value": "$INSTALL_DIR/lib/tdbc1.1.15"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}

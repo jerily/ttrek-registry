@@ -1,0 +1,51 @@
+{
+  "name": "tdbcodbc",
+  "license": "TCL",
+  "description": "ODBC database driver for Tcl Database Connectivity.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "tdbc", "odbc", "sql", "database"],
+  "url": "https://github.com/tcltk/tdbcodbc",
+  "version": "1.1.15",
+  "scripts": {},
+  "dependencies": {
+    "tcl": "=9.1.0",
+    "tdbc": "=1.1.15"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "5b8607379035e0a21b4e6eadda66176321e4149d4238552808b06f7d1fa3ed8d",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.1.0/tdbcodbc1.1.15.tar.gz/download",
+        "sha256": "3729f8f7ae59163c29f646da6ac980dd24e8b1ada7903e7d11e89f8d7dbd36c2"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "configure",
+        "options": [
+          {
+            "name": "with-tcl",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "with-tdbc",
+            "value": "$INSTALL_DIR/lib/tdbc1.1.15"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}
