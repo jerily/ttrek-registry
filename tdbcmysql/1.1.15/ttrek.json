@@ -1,0 +1,51 @@
+{
+  "name": "tdbcmysql",
+  "license": "TCL",
+  "description": "MySQL database driver for Tcl Database Connectivity.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "tdbc", "mysql", "sql", "database"],
+  "url": "https://github.com/tcltk/tdbcmysql",
+  "version": "1.1.15",
+  "scripts": {},
+  "dependencies": {
+    "tcl": "=9.1.0",
+    "tdbc": "=1.1.15"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "68247f824a5fe39ae24a04df181deb11bcc25fdfefe939a3d5ec4b2cdf8c276b",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.1.0/tdbcmysql1.1.15.tar.gz/download",
+        "sha256": "c806402a9009bcd720e0e1d17c57ce9d0ba0ad7c4555b1b7da1ace599060b387"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "configure",
+        "options": [
+          {
+            "name": "with-tcl",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "with-tdbc",
+            "value": "$INSTALL_DIR/lib/tdbc1.1.15"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}

@@ -1,0 +1,51 @@
+{
+  "name": "tdbcpostgres",
+  "license": "TCL",
+  "description": "PostgreSQL database driver for Tcl Database Connectivity.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "tdbc", "postgresql", "sql", "database"],
+  "url": "https://github.com/tcltk/tdbcpostgres",
+  "version": "1.1.15",
+  "scripts": {},
+  "dependencies": {
+    "tcl": "=9.1.0",
+    "tdbc": "=1.1.15"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "df4dd906b4b1281b3e0f9a6d8bf2cad63e86cba91077b4e2fc9638f2589a36ff",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://sourceforge.net/projects/tcl/files/Tcl/9.1.0/tdbcpostgres1.1.15.tar.gz/download",
+        "sha256": "2e7d47bfcdb6a56c4dd4e03bc53d4a01dc7a802ab47f7afe631055796d2d680e"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "configure",
+        "options": [
+          {
+            "name": "with-tcl",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "with-tdbc",
+            "value": "$INSTALL_DIR/lib/tdbc1.1.15"
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}
