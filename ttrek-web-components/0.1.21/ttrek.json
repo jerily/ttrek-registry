@@ -1,0 +1,40 @@
+{
+  "name": "ttrek-web-components",
+  "version": "0.1.21",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-components",
+  "description": "Reusable frontend components, JavaScript modules, and stylesheets.",
+  "dependencies": {
+    "ttrek-web-cdn": "=0.1.0",
+    "tcl": "=9.1.0",
+    "tjson": "=1.0.30"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-components.git",
+        "branch": "v0.1.21"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make"
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}

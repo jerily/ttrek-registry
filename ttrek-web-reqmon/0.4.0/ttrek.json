@@ -1,0 +1,38 @@
+{
+  "name": "ttrek-web-reqmon",
+  "version": "0.4.0",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-reqmon",
+  "description": "HTTP request monitoring, traffic statistics, and response-time tracking.",
+  "dependencies": {
+    "ttrek-web-core": "^0.3.0",
+    "ttrek-web-user": "^3.0.0",
+    "ttrek-web-widgets": "^0.2.0",
+    "ttrek-web-adapters": "^0.2.0"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-reqmon.git",
+        "branch": "v0.4.0"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  }
+}

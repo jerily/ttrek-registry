@@ -1,0 +1,37 @@
+{
+  "name": "ttrek-web-ai",
+  "version": "0.2.0",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-ai",
+  "description": "AI-powered text generation and conversational interfaces.",
+  "languages": [
+    "TCL"
+  ],
+  "dependencies": {
+    "ttrek-web-core": "^0.3.0",
+    "openai-sdk-tcl": "^0.1.0",
+    "tjson": "^1.0.30"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-ai.git",
+        "branch": "v0.2.0"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}
