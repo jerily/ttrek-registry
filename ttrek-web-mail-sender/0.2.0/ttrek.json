@@ -1,0 +1,36 @@
+{
+  "name": "ttrek-web-mail-sender",
+  "version": "0.2.0",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-mail-sender",
+  "description": "Asynchronous email delivery using Amazon SQS and SES.",
+  "languages": [
+    "TCL"
+  ],
+  "dependencies": {
+    "ttrek-web-patch": "^0.2.0",
+    "pure-tcl-aws-ses": "^1.0.0"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-mail-sender.git",
+        "branch": "v0.2.0"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}

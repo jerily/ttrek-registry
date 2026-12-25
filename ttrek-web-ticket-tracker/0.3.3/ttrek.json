@@ -1,0 +1,41 @@
+{
+  "name": "ttrek-web-ticket-tracker",
+  "version": "0.3.3",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-ticket-tracker",
+  "description": "Ticket management with Kanban boards, priorities, and team assignments.",
+  "languages": [
+    "TCL"
+  ],
+  "dependencies": {
+    "ttrek-web-core": "^0.3.3",
+    "ttrek-web-components": "^0.1.18",
+    "ttrek-web-adapters": "^0.3.1",
+    "ttrek-web-i18n": "^0.2.1",
+    "ttrek-web-team": "^0.3.3",
+    "ttrek-web-files": "^0.3.0",
+    "tpersist": "^0.1.17"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-ticket-tracker.git",
+        "branch": "v0.3.3"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}

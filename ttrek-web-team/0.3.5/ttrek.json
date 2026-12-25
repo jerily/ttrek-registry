@@ -1,0 +1,41 @@
+{
+  "name": "ttrek-web-team",
+  "version": "0.3.5",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-team",
+  "description": "Team workspaces, membership management, roles, and invitations.",
+  "languages": [
+    "TCL"
+  ],
+  "dependencies": {
+    "ttrek-web-core": "^0.3.4",
+    "ttrek-web-i18n": "^0.2.1",
+    "ttrek-web-adapters": "^0.3.1",
+    "ttrek-web-user": "^3.0.6",
+    "tpersist": "^0.1.17",
+    "ksuid-tcl": "^1.0.5",
+    "thashlib": "^0.1.1"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-team.git",
+        "branch": "v0.3.5"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}

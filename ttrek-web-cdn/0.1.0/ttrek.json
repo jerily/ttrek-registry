@@ -1,0 +1,33 @@
+{
+  "name": "ttrek-web-cdn",
+  "version": "0.1.0",
+  "license": "BSD-3-Clause",
+  "url": "https://github.com/jerily/ttrek-web-cdn",
+  "description": "CDN integration for versioned application and package assets.",
+  "dependencies": {
+    "tcl": ">=9.1.0,<10.0.0",
+    "tdom": "^0.9.6"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "git",
+        "url": "https://github.com/jerily/ttrek-web-cdn.git",
+        "branch": "v0.1.0"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}
