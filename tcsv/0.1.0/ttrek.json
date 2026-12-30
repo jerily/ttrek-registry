@@ -1,0 +1,71 @@
+{
+  "name": "tcsv",
+  "version": "0.1.0",
+  "license": "MIT",
+  "url": "https://github.com/jerily/tcsv",
+  "description": "Parse and encode delimited text in Tcl with libcsv.",
+  "dependencies": {
+    "tcl": "^9.1.0",
+    "libcsv": "=3.0.3"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/tcsv/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "39fc9ecd9f9e38ed4dee62b6210a0c478ee829f3c63b06c68f27af582652e092"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "CMAKE_INSTALL_LIBDIR",
+            "value": "lib"
+          },
+          {
+            "name": "CMAKE_BUILD_TYPE",
+            "value": "Release"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          },
+          {
+            "name": "TCL_LIBRARY_DIR",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make",
+        "config": "Release",
+        "parallel": true
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  },
+  "languages": [
+    "C",
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "csv",
+    "parsing",
+    "serialization"
+  ],
+  "recipeChecksum": "b26c5fdb916fc701181836619df8c366ed9cd0717c63035c60c331d4f6321126"
+}
