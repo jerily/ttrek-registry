@@ -4,6 +4,9 @@
   "license": "BSD-3-Clause",
   "url": "https://github.com/jerily/ttrek-web-widgets",
   "description": "Composable, permission-aware widgets for Jinja templates.",
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-i18n": "^0.2.1",
     "tcl": ">=9.1.0,<10.0.0",

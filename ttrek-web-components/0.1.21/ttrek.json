@@ -4,6 +4,9 @@
   "license": "BSD-3-Clause",
   "url": "https://github.com/jerily/ttrek-web-components",
   "description": "Reusable frontend components, JavaScript modules, and stylesheets.",
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-cdn": "=0.1.0",
     "tcl": "=9.1.0",

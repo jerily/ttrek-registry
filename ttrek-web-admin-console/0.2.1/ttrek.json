@@ -4,6 +4,9 @@
   "license": "BSD-3-Clause",
   "url": "https://github.com/jerily/ttrek-web-admin-console",
   "description": "Permission-based administration dashboards with extensible widgets.",
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-core": "^0.3.3",
     "ttrek-web-user": "^3.0.5",
