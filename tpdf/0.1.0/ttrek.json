@@ -1,0 +1,73 @@
+{
+  "name": "tpdf",
+  "version": "0.1.0",
+  "license": "MIT",
+  "url": "https://github.com/jerily/tpdf",
+  "description": "Extract text, read metadata, merge pages and generate PDFs from text or Markdown in Tcl.",
+  "dependencies": {
+    "tcl": "^9.1.0",
+    "pdfio": "=1.6.7",
+    "cmark-gfm": "0.29.0-gfm.13"
+  },
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/tpdf/archive/refs/tags/v0.1.0.tar.gz",
+        "sha256": "36668ff43dd8e295696adeca144508681255c80bffd0970a80914166d88aebad"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "CMAKE_INSTALL_LIBDIR",
+            "value": "lib"
+          },
+          {
+            "name": "CMAKE_BUILD_TYPE",
+            "value": "Release"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          },
+          {
+            "name": "TCL_LIBRARY_DIR",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "BUILD_TESTING",
+            "value": "OFF"
+          }
+        ]
+      },
+      {
+        "cmd": "cmake_make",
+        "parallel": true,
+        "config": "Release"
+      },
+      {
+        "cmd": "cmake_install",
+        "config": "Release"
+      }
+    ]
+  },
+  "languages": [
+    "C",
+    "TCL"
+  ],
+  "tags": [
+    "tcl",
+    "pdf",
+    "documents",
+    "markdown",
+    "text-extraction"
+  ],
+  "recipeChecksum": "80d9ffccfac7cc5a8ca2a0fb24031264af5e6a099814e4663264b11588f8140a"
+}
