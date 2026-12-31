@@ -4,6 +4,9 @@
   "license": "BSD-3-Clause",
   "url": "https://github.com/jerily/ttrek-web-adapters",
   "description": "Controlled access to application services from sandboxed Tcl handlers.",
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-i18n": "^0.2.1",
     "cmark-gfm-tcl": "^0.1.2",

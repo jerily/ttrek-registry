@@ -4,6 +4,9 @@
   "license": "BSD-3-Clause",
   "url": "https://github.com/jerily/ttrek-web-patch",
   "description": "Direct and scheduled background task execution on AWS Lambda.",
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "tcl": "^9.1.0",
     "ttrek-web-core": "^0.3.0",

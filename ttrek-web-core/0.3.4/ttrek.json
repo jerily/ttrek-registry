@@ -5,6 +5,9 @@
   "url": "https://github.com/jerily/ttrek-web-core",
   "description": "Shared foundation for routing, middleware, and web package integration.",
   "scripts": {},
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-cdn": "^0.1.0",
     "tcl": ">=9.1.0,<10.0.0",

@@ -5,6 +5,9 @@
   "url": "https://github.com/jerily/ttrek-web-user",
   "description": "User accounts, authentication, permissions, and multi-factor authentication.",
   "scripts": {},
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-i18n": "^0.2.1",
     "ttrek-web-core": "^0.3.4",

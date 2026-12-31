@@ -5,6 +5,9 @@
   "url": "https://github.com/jerily/ttrek-web-i18n",
   "description": "Internationalization, translation catalogs, and editable multilingual content.",
   "scripts": {},
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-components": "^0.1.18",
     "ttrek-web-core": "^0.3.3",

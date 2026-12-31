@@ -4,6 +4,9 @@
   "license": "BSD-3-Clause",
   "url": "https://github.com/jerily/ttrek-web-reqmon",
   "description": "HTTP request monitoring, traffic statistics, and response-time tracking.",
+  "languages": [
+    "TCL"
+  ],
   "dependencies": {
     "ttrek-web-core": "^0.3.0",
     "ttrek-web-user": "^3.0.0",
