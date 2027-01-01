@@ -1,0 +1,69 @@
+{
+  "name": "example-community",
+  "version": "1.0.0",
+  "license": "MIT",
+  "description": "Juniper Yard, a community garden with discussions, shared guides and a journal.",
+  "url": "https://github.com/jerily/example-community",
+  "languages": [
+    "TCL"
+  ],
+  "dependencies": {
+    "tcl": "=9.1.0",
+    "ttrek-web-host": "=0.3.14",
+    "ttrek-web-wiki": "=5.1.3",
+    "ttrek-web-blog": "=4.1.4",
+    "ttrek-web-components": "=0.1.21",
+    "ttrek-web-core": "=0.3.4",
+    "ttrek-web-widgets": "=0.2.1",
+    "tpersist-sqlite": "=0.1.9",
+    "ttrek-web-user": "=3.0.11",
+    "ttrek-web-forum": "=2.0.2",
+    "ttrek-web-files": "=0.3.1",
+    "ttrek-web-prefs": "=0.2.0",
+    "ttrek-web-i18n": "=0.2.1",
+    "ttrek-web-admin-console": "=0.2.1",
+    "tsession-sqlite": "=1.0.2"
+  },
+  "scripts": {
+    "start": {
+      "package": "<self>",
+      "file": "main.tcl"
+    }
+  },
+  "tags": [
+    "tcl",
+    "example",
+    "web",
+    "sqlite",
+    "wiki",
+    "blog",
+    "community",
+    "forum"
+  ],
+  "recipeChecksum": "9ea0616445010dccaf6bbb163faaad34ea4f81275566dc29798f656a0838d0a5",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/example-community/archive/refs/tags/v1.0.0.tar.gz",
+        "sha256": "a899285921892e0539073c1bf08275c2399fd5ac917ae9c0f30bab19b7441016"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          {
+            "name": "PREFIX",
+            "value": "$INSTALL_DIR"
+          }
+        ]
+      }
+    ]
+  }
+}
