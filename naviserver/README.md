@@ -28,11 +28,10 @@ include the example.
 
 The 4.99.36, 5.0.8, 5.1.3, and 5.2.0 recipes remove empty entries from the
 runtime library search path. The archive checksums are unchanged. If you
-installed one of these versions before the fix, refresh the registry and
-force a rebuild using your installed version in place of `5.2.0`.
+installed one of these versions before the fix, force a rebuild using
+your installed version in place of `5.2.0`.
 
 ```sh
-ttrek sync
 ttrek install -force naviserver@5.2.0
 ```
 
