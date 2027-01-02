@@ -1,0 +1,54 @@
+{
+  "name": "twebserver",
+  "license": "MIT",
+  "description": "Multithreaded HTTP and HTTPS web server extension for Tcl.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "http", "https", "web", "server", "threads"],
+  "url": "https://github.com/jerily/twebserver",
+  "version": "1.48.0",
+  "scripts": {},
+  "dependencies": {
+    "openssl": "^3.5.10",
+    "tcl": ">=8.6.14"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "84f4e7393b3d2bf9f5b84c966a5aed73e59b5c384323b65d092685423a2c7b7f",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/jerily/twebserver/archive/refs/tags/v1.48.0.tar.gz",
+        "sha256": "8928d3835c4e8523da3322e8083f441fdc76a01abf292a7302fb3c24f5d6e508"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd"
+      },
+      {
+        "cmd": "cmake_config",
+        "options": [
+          {
+            "name": "OPENSSL_ROOT_DIR",
+            "value": "$INSTALL_DIR"
+          },
+          {
+            "name": "TCL_LIBRARY_DIR",
+            "value": "$INSTALL_DIR/lib"
+          },
+          {
+            "name": "TCL_INCLUDE_PATH",
+            "value": "$INSTALL_DIR/include"
+          }
+        ]
+      },
+      {
+        "cmd": "make"
+      },
+      {
+        "cmd": "make_install"
+      }
+    ]
+  }
+}
