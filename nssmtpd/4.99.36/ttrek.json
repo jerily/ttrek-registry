@@ -1,0 +1,35 @@
+{
+  "name": "nssmtpd",
+  "license": "MPL-2.0",
+  "description": "SMTP server module for NaviServer.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "naviserver", "smtp", "email", "server"],
+  "url": "https://github.com/naviserver-project/nssmtpd",
+  "version": "4.99.36",
+  "scripts": {},
+  "dependencies": {
+    "naviserver": "=4.99.36"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "f756221b2fe239332050398092036f83d08abcb753d9139264f09a5d0828d541",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/4.99.36/naviserver-4.99.36-modules.tar.gz",
+        "sha256": "b01711ce83e7bf9800020c7ef1620441e2dbdcad0bec9f605742f83d5c2f26e7"
+      },
+      { "cmd": "unpack" },
+      { "cmd": "cd", "dirname": "$SOURCE_DIR/nssmtpd" },
+      {
+        "cmd": "make",
+        "parallel": true,
+        "options": [{ "name": "NAVISERVER", "value": "$INSTALL_DIR" }]
+      },
+      {
+        "cmd": "make_install",
+        "options": [{ "name": "NAVISERVER", "value": "$INSTALL_DIR" }]
+      }
+    ]
+  }
+}

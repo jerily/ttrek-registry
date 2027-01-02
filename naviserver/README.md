@@ -1,8 +1,13 @@
 # NaviServer and OpenACS modules
 
-The registry provides NaviServer 4.99.35, 5.0.7, 5.1.1, and 5.1.2 using the
-[upstream releases](https://github.com/naviserver-project/naviserver/releases).
-The 4.99.35 recipe selects Tcl 8.6. The 5.x recipes support Tcl 8.6 and Tcl 9.
+The recipes use the [NaviServer release archives on SourceForge](https://sourceforge.net/projects/naviserver/files/naviserver/).
+
+| NaviServer | Tcl | Matching `nsdbpg`, `nssmtpd`, and `nsstats` recipes |
+| --- | --- | --- |
+| 5.2.0 | 8.6 or 9 | 5.2.0 |
+| 5.1.1, 5.1.2, 5.1.3 | 8.6 or 9 | 5.1.1, 5.1.2, 5.1.3 |
+| 5.0.7, 5.0.8 | 8.6 or 9 | 5.0.8 |
+| 4.99.35, 4.99.36 | 8.6 | 4.99.36 |
 
 ## Run the example
 
@@ -10,21 +15,24 @@ In a new project directory:
 
 ```sh
 ttrek init -y
-ttrek install naviserver@5.1.2
+ttrek install naviserver@5.2.0
 ttrek run -package naviserver -script start-example
 ```
 
 Open <http://127.0.0.1:8000/> to see `Hello from NaviServer!`. Press Ctrl-C to
 stop the foreground server. The script writes its configuration and example page
-under `naviserver-example/` in the project. The same command works after
-installing `naviserver@4.99.35` or `naviserver@5.0.7`.
+under `naviserver-example/` in the project. All listed releases except 5.1.1
+include the example.
 
 ## External modules
 
-The 5.1.1 and 5.1.2 module recipes each use the matching upstream modules
-archive and depend on that exact NaviServer version. All three modules changed
-in the 5.1.2 archive. The bundled versions are nsdbpg 2.10, nssmtpd 2.8,
-and nsstats 1.15.
+Each module recipe uses the modules archive for its exact NaviServer version.
+The 4.99.36, 5.0.8, 5.1.3, and 5.2.0 archives bundle nsdbpg 2.11,
+nssmtpd 2.8, and nsstats 1.16. To add all three to the 5.2.0 example, run
+
+```sh
+ttrek install nsdbpg@5.2.0 nssmtpd@5.2.0 nsstats@5.2.0
+```
 
 - `nsdbpg` supplies the PostgreSQL driver required by OpenACS with PostgreSQL.
   It depends on `libpq` 16.15.0 (upstream PostgreSQL 16.15), which installs the
