@@ -24,6 +24,21 @@ stop the foreground server. The script writes its configuration and example page
 under `naviserver-example/` in the project. All listed releases except 5.1.1
 include the example.
 
+## Rebuild an existing installation
+
+The 4.99.36, 5.0.8, 5.1.3, and 5.2.0 recipes remove empty entries from the
+runtime library search path. The archive checksums are unchanged. If you
+installed one of these versions before the fix, refresh the registry and
+force a rebuild using your installed version in place of `5.2.0`.
+
+```sh
+ttrek sync
+ttrek install -force naviserver@5.2.0
+```
+
+This also rebuilds installed modules that depend on NaviServer. Restart
+any running instances to load the rebuilt binaries.
+
 ## External modules
 
 Each module recipe uses the modules archive for its exact NaviServer version.
