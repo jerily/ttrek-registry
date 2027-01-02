@@ -1,0 +1,41 @@
+{
+  "name": "naviserver",
+  "license": "MPL-2.0",
+  "description": "Multithreaded web application server with embedded Tcl.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "web", "http", "server", "concurrency"],
+  "url": "https://github.com/naviserver-project/naviserver",
+  "version": "5.1.3",
+  "scripts": {
+    "start-example": { "file": "start-example.sh" }
+  },
+  "dependencies": {
+    "tcl": ">=8.6.14,<10.0.0",
+    "openssl": "^3.5.9",
+    "zlib": "^1.3.2"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "fdab425100c12a1e20ac45a91f8d49ed2b8401b9aec9f5262f271bb6d8a6a656",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.1.3/naviserver-5.1.3.tar.gz",
+        "sha256": "d97327961916ba7fdd129f490f287510c334051cb7b24448eaf7ef5d50d1efb3"
+      },
+      { "cmd": "unpack" },
+      { "cmd": "cd", "dirname": "$SOURCE_DIR" },
+      {
+        "cmd": "configure",
+        "options": [
+          { "name": "with-tcl", "value": "$INSTALL_DIR/lib" },
+          { "name": "with-tclinclude", "value": "$INSTALL_DIR/include" },
+          { "name": "with-openssl", "value": "$INSTALL_DIR" },
+          { "name": "with-zlib", "value": "$INSTALL_DIR" }
+        ]
+      },
+      { "cmd": "make", "parallel": true },
+      { "cmd": "make_install" }
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "name": "nsdbpg",
+  "license": "MPL-2.0",
+  "description": "PostgreSQL database driver for NaviServer.",
+  "languages": ["C", "TCL"],
+  "tags": ["tcl", "naviserver", "postgresql", "sql", "database"],
+  "url": "https://github.com/naviserver-project/nsdbpg",
+  "version": "5.2.0",
+  "scripts": {},
+  "dependencies": {
+    "naviserver": "=5.2.0",
+    "libpq": "^16.15.0"
+  },
+  "devDependencies": {},
+  "recipeChecksum": "87af0313eecbf3b72f5c9b1f75c5a27bca1048b0942103f40ae3bef516fe4400",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://downloads.sourceforge.net/project/naviserver/naviserver/5.2.0/naviserver-5.2.0-modules.tar.gz",
+        "sha256": "b5b5db11bde081a4583ff260eb39dc4e9c92b8e7dd81c7b79cf99e2068ea1f33"
+      },
+      { "cmd": "unpack" },
+      { "cmd": "cd", "dirname": "$SOURCE_DIR/nsdbpg" },
+      {
+        "cmd": "make",
+        "parallel": true,
+        "options": [
+          { "name": "NAVISERVER", "value": "$INSTALL_DIR" },
+          { "name": "PGINCLUDE", "value": "$INSTALL_DIR/include" },
+          { "name": "PGLIB", "value": "$INSTALL_DIR/lib" }
+        ]
+      },
+      {
+        "cmd": "make_install",
+        "options": [
+          { "name": "NAVISERVER", "value": "$INSTALL_DIR" },
+          { "name": "PGINCLUDE", "value": "$INSTALL_DIR/include" },
+          { "name": "PGLIB", "value": "$INSTALL_DIR/lib" }
+        ]
+      }
+    ]
+  }
+}
