@@ -1,0 +1,24 @@
+--- a/configure
++++ b/configure
+@@ -10107,15 +10107,15 @@
+         LDLIB="$LDLIB -nostartfiles"
+       ;;
+     esac
+-    CCRPATH="\$(CCRFLAG):\$(INSTLIB)"
+-    LDRPATH="\$(LDRFLAG):\$(INSTLIB)"
++    CCRPATH="\$(CCRFLAG)\$(if \$(strip \$(LIB_RUNTIME_DIR)),:)\$(INSTLIB)"
++    LDRPATH="\$(LDRFLAG)\$(if \$(strip \$(LIB_RUNTIME_DIR)),:)\$(INSTLIB)"
+     if test "$TCL_EXEC_PREFIX" != "$prefix"; then
+-      CCRPATH="$CCRPATH \$(CCRFLAG):\$(TCL_EXEC_PREFIX)/lib"
+-      LDRPATH="$LDRPATH \$(LDRFLAG):\$(TCL_EXEC_PREFIX)/lib"
++      CCRPATH="$CCRPATH \$(CCRFLAG)\$(if \$(strip \$(LIB_RUNTIME_DIR)),:)\$(TCL_EXEC_PREFIX)/lib"
++      LDRPATH="$LDRPATH \$(LDRFLAG)\$(if \$(strip \$(LIB_RUNTIME_DIR)),:)\$(TCL_EXEC_PREFIX)/lib"
+     fi
+     if test -d /usr/lib/lwp; then
+-      CCRPATH="$CCRPATH \$(CCRFLAG):/usr/lib/lwp"
+-      LDRPATH="$LDRPATH \$(LDRFLAG):/usr/lib/lwp"
++      CCRPATH="$CCRPATH \$(CCRFLAG)\$(if \$(strip \$(LIB_RUNTIME_DIR)),:)/usr/lib/lwp"
++      LDRPATH="$LDRPATH \$(LDRFLAG)\$(if \$(strip \$(LIB_RUNTIME_DIR)),:)/usr/lib/lwp"
+     fi
+     LDSO="\$(LDLIB)"
+     CCRPATHS="\$(CCRPATH)"

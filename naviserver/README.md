@@ -26,10 +26,9 @@ include the example.
 
 ## Rebuild an existing installation
 
-The 4.99.36, 5.0.8, 5.1.3, and 5.2.0 recipes remove empty entries from the
-runtime library search path. The archive checksums are unchanged. If you
-installed one of these versions before the fix, force a rebuild using
-your installed version in place of `5.2.0`.
+All listed recipes remove empty entries from the Linux runtime library search
+path. The archive checksums are unchanged. If you installed NaviServer before
+the fix, force a rebuild using your installed version in place of `5.2.0`.
 
 ```sh
 ttrek install -force naviserver@5.2.0
@@ -37,6 +36,15 @@ ttrek install -force naviserver@5.2.0
 
 This also rebuilds installed modules that depend on NaviServer. Restart
 any running instances to load the rebuilt binaries.
+
+On Linux, run this check from the project directory.
+
+```sh
+readelf -d ttrek-venv/local/bin/nsd | grep -E 'RUNPATH|RPATH'
+```
+
+The path should contain only the absolute path to the installation's `lib`
+directory. A leading colon, a trailing colon or `::` indicates an empty entry.
 
 ## External modules
 
@@ -59,7 +67,10 @@ ttrek install nsdbpg@5.2.0 nssmtpd@5.2.0 nsstats@5.2.0
   the application's `packages/acs-subsite/www/admin/` directory and configure
   the module using NaviServer's supplied OpenACS configuration.
 
-For the released OpenACS 5.10.1 line, select Tcl 8.6 explicitly:
+OpenACS 5.10.1 pins NaviServer 5.1.1, which is affected by the
+[outbound TLS verification advisory](https://github.com/naviserver-project/naviserver/security/advisories/GHSA-wjxw-c57g-rmpq).
+The library search path fix leaves that issue unchanged. For this OpenACS
+release, select Tcl 8.6 explicitly.
 
 ```sh
 ttrek gen-script \
