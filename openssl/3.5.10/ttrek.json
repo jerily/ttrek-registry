@@ -1,0 +1,61 @@
+{
+  "name": "openssl",
+  "license": "Apache-2.0",
+  "description": "TLS protocol implementation and cryptographic library and tools.",
+  "languages": ["C"],
+  "tags": ["tls", "ssl", "cryptography", "security"],
+  "url": "https://github.com/openssl/openssl",
+  "version": "3.5.10",
+  "scripts": {},
+  "dependencies": {},
+  "devDependencies": {},
+  "recipeChecksum": "a26f7740b26adcb987f763843515ff6121f6e89444a469138f42538c30376176",
+  "build": {
+    "default": [
+      {
+        "cmd": "download",
+        "url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.10/openssl-3.5.10.tar.gz",
+        "sha256": "809c73022dfbda5dc7c6c6908cb838d59cbbace61c02f4e6b5cbf0b3c456ca03"
+      },
+      {
+        "cmd": "unpack"
+      },
+      {
+        "cmd": "cd",
+        "dirname": "$SOURCE_DIR"
+      },
+      {
+        "cmd": "configure",
+        "path": "./Configure",
+        "options": [
+          {
+            "name": "libdir",
+            "value": "lib"
+          },
+          {
+            "name": "no-shared",
+            "if": "+static",
+            "option_prefix": ""
+          },
+          {
+            "name": "no-pinshared",
+            "if": "+static",
+            "option_prefix": ""
+          },
+          {
+            "name": "no-tests",
+            "option_prefix": ""
+          }
+        ]
+      },
+      {
+        "cmd": "make",
+        "parallel": true
+      },
+      {
+        "cmd": "make_install",
+        "target": "install_sw"
+      }
+    ]
+  }
+}
