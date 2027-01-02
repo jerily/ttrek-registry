@@ -24,6 +24,7 @@
         "sha256": "d4a6c740baf67b1ece0371dde9304ccffa2103f65ab54058a1998edb2bfbbec2"
       },
       { "cmd": "unpack" },
+      { "cmd": "patch", "filename": "runpath.diff", "p_num": "1" },
       { "cmd": "cd", "dirname": "$SOURCE_DIR" },
       {
         "cmd": "configure",
